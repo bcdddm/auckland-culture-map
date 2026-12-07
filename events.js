@@ -1,6 +1,6 @@
 // 由 scraper/scrape.py 自动生成 — 请勿手改（手动条目放 scraper/manual_events.json）
 window.EVENTS = {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "sample": false,
   "items": [
     {
@@ -51,7 +51,7 @@ window.EVENTS = {
       "kind": "exhibition",
       "url": "https://www.upstairs.org.nz/events/2026/1/23/sunaiyna-dass-through-my-eyes",
       "desc": "Jan 23 to 8 Feb Sunaiyna Dass 'Through My Eyes' Fri, 23 Jan 2026 4:00 pm Sun, 8 Feb 2026 4:00 pm The Upstairs Art Gallery (map) Google Calendar ICS You are warmly invited to the op",
-      "end": "2027-01-23",
+      "end": "2027-02-08",
       "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/69293a7a72a2e26bb8ea9851/1764309635790/Sunaiyna+Dass.jpg?format=1500w"
     },
     {
@@ -86,6 +86,15 @@ window.EVENTS = {
       "url": "https://www.aucklandartgallery.com/visit/exhibitions"
     },
     {
+      "venue": "openbook",
+      "title": "3:00 pm 15:00 Reading and Writing Political Fiction Now Sunday, 3:00 pm 4:00 pm 15:00 16:00 The Open Book (map",
+      "date": "2026-02-08",
+      "kind": "reading",
+      "url": "https://theopenbook.co.nz/events/2026/1/22/political-fiction-now",
+      "desc": "Feb 8 3:00 pm 15:00 Reading and Writing Political Fiction Now Sunday, 8 February 2026 3:00 pm 4:00 pm 15:00 16:00 The Open Book (map) Google Calendar ICS Writers Jordy Rosenberg an",
+      "end": "2027-02-08"
+    },
+    {
       "venue": "aag",
       "title": "Yoga and art immersion | Sundays Wellbeing Adults $20, Members $18",
       "date": "2026-02-15",
@@ -111,7 +120,8 @@ window.EVENTS = {
       "kind": "workshop",
       "url": "https://www.maritimemuseum.co.nz/events/make-days-at-the-maritime-museum",
       "desc": "events Make Days at the Maritime Museum 10 Mar – 7 Dec",
-      "end": "2026-12-07"
+      "end": "2026-12-07",
+      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/girl-and-maritime-museum-doing-crafts-at-new-zealand-maritime-museum.webp"
     },
     {
       "venue": "civic",
@@ -511,16 +521,6 @@ window.EVENTS = {
       "descZh": "ARTIS 画廊（Parnell）七月群展，7月7日至31日。"
     },
     {
-      "venue": "upstairs",
-      "title": "Call to Artists - EAA2026 Tue, 11:00 pm Sun, 12:00 pm The Upstairs Art Gallery (map) Google Calendar ICS Welco",
-      "date": "2026-07-07",
-      "kind": "exhibition",
-      "url": "https://www.upstairs.org.nz/events/2026/7/7/call-to-artists-eaa2026",
-      "desc": "Jul 7 to 6 Sept Call to Artists - EAA2026 Tue, 7 Jul 2026 11:00 pm Sun, 6 Sept 2026 12:00 pm The Upstairs Art Gallery (map) Google Calendar ICS Welcome to our annual Emerging Artis",
-      "end": "2026-09-06",
-      "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/6a4cd574eef1b273ecc8a85e/1783420286049/Call+to+artists+EAA+2026.jpg?format=1500w"
-    },
-    {
       "venue": "gowlangsford",
       "title": "Michael Hight: The Seasons (City)",
       "zh": "Michael Hight《The Seasons》",
@@ -549,14 +549,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://hlt.nz/whats-on/",
       "desc": "The 2026 season View entire season HLT Presents Bloomsday Directed by Penel Keegan 11 July - 1 August, 8pm Book Now Show Details HLT Presents The Cottage Directed by Laurie Mills 1"
-    },
-    {
-      "venue": "howicklittle",
-      "title": "HLT Presents Bloomsday Directed by Penel Keegan 11 July - 1 August, 8pm Book Now Show Details",
-      "date": "2026-07-11",
-      "kind": "opening",
-      "url": "https://hlt.nz/whats-on/events-calendar/bloomsday/",
-      "desc": "HLT Presents Bloomsday Directed by Penel Keegan 11 July - 1 August, 8pm Book Now Show Details"
     },
     {
       "venue": "webbs",
@@ -785,16 +777,6 @@ window.EVENTS = {
       "url": "https://www.parnellgallery.co.nz/exhibitions/gareth-barlow-2026/",
       "desc": "Share the Air Gareth Barlow Preview: Thursday 23 July, 5:30-7pm Exhibition: 23 July - 6 August 2026",
       "img": "https://www.parnellgallery.co.nz/app/uploads/2022/02/og-social.png"
-    },
-    {
-      "venue": "sanderson",
-      "title": "MOTHERMOTHER Sanderson, in partnership with mothermother, are delighted to present MOTHERMOTHER – An exhibitio",
-      "date": "2026-07-23",
-      "kind": "exhibition",
-      "url": "https://www.sanderson.co.nz/exhibitions/481-mothermother/overview/",
-      "desc": "MOTHERMOTHER 23 Jul - 23 Aug 2026 Sanderson, in partnership with mothermother, are delighted to present MOTHERMOTHER – An exhibition that investigates mother-centred frameworks and",
-      "end": "2026-08-23",
-      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1962/usr/images/exhibitions/main_image_override/481/sophie-bannan.jpeg"
     },
     {
       "venue": "asbwaterfront",
@@ -1212,25 +1194,6 @@ window.EVENTS = {
       "end": "2026-10-31"
     },
     {
-      "venue": "artis",
-      "title": "Richard Mathieson Shadow Casters 9 - Shadow Casters brings together a collection of new and recent works explo",
-      "date": "2026-08-23",
-      "kind": "workshop",
-      "url": "https://www.artisgallery.co.nz/exhibitions/129-richard-mathieson-shadow-casters/",
-      "desc": "Richard Mathieson Shadow Casters 9 - 23 August 2026 Shadow Casters brings together a collection of new and recent works exploring Richard Mathieson's enduring interest in form, str",
-      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1490/usr/images/exhibitions/main_image_override/129/glance.jpeg"
-    },
-    {
-      "venue": "teuru",
-      "title": "(Extended to ) Ruth Ige The Evocation of Worlds For Ruth Ige, painting becomes a site of passage: between memo",
-      "date": "2026-08-23",
-      "kind": "exhibition",
-      "url": "https://teuru.org.nz/products/ruth-ige-the-evocation-of-worlds",
-      "desc": "23 AUG – 15 NOV (Extended to 22 NOV) Ruth Ige The Evocation of Worlds For Ruth Ige, painting becomes a site of passage: between memory and prophecy, intimacy and myth Learn more",
-      "end": "2026-11-22",
-      "img": "http://teuru.org.nz/cdn/shop/files/DSF5461lrg_copy.jpg?v=1788231366"
-    },
-    {
       "venue": "teuru",
       "title": "Ruth Ige: The Evocation of Worlds",
       "zh": "Ruth Ige《世界的召唤》",
@@ -1403,7 +1366,8 @@ window.EVENTS = {
       "kind": "exhibition",
       "url": "https://www.maritimemuseum.co.nz/events/guided-tours",
       "desc": "events Guided Tours 2 Sep – 30 Dec",
-      "end": "2026-12-30"
+      "end": "2026-12-30",
+      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/guided-tour.webp"
     },
     {
       "venue": "michaellett",
@@ -1615,15 +1579,6 @@ window.EVENTS = {
       "end": "2026-10-11"
     },
     {
-      "venue": "sanderson",
-      "title": "LI SI RONG Nowhere, Now Here Sanderson are delighted to present the exhibition Nowhere, Now Here by Li Si Rong",
-      "date": "2026-09-16",
-      "kind": "exhibition",
-      "url": "https://www.sanderson.co.nz/exhibitions/484-li-si-rong-nowhere-now-here/overview/",
-      "desc": "LI SI RONG Nowhere, Now Here 16 Sep - 11 Oct 2026 Sanderson are delighted to present the exhibition Nowhere, Now Here by Li Si Rong. Nowhere, Now Here By Amy Stewart Here is a coll",
-      "end": "2026-10-11"
-    },
-    {
       "venue": "foenander",
       "title": "Lottie Consalvo: Cigam We Were Never Just Weeds By Dina Jezdić There is a dandelion growing somewhere nearby. ",
       "date": "2026-09-17",
@@ -1679,15 +1634,6 @@ window.EVENTS = {
       "url": "https://lakehousearts.org.nz/tag/becroft/",
       "desc": "Becroft , exhibition The Unraveling – BECROFT GALLERY SATURDAY SEPTEMBER 19th - THURSDAY OCTOBER 8th EXHIBITION CELEBRATION SUNDAY SEPTEMBER 20th . Learn More",
       "end": "2026-10-08"
-    },
-    {
-      "venue": "maritime",
-      "title": "events The Man whose Mother was a Pirate with Emma Collicott",
-      "date": "2026-09-19",
-      "kind": "opening",
-      "url": "https://www.maritimemuseum.co.nz/events/the-man-whose-mother-was-a-pirate-with-emma-collicott",
-      "desc": "events The Man whose Mother was a Pirate with Emma Collicott 19 Sep",
-      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/the-man-whose-mother-was-a-pirate.webp"
     },
     {
       "venue": "teuru",
@@ -1757,14 +1703,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://melanierogergallery.com/exhibitions/aileen",
       "desc": "Henrietta Harris Aileen 18th Sep – 20th Sep 2026"
-    },
-    {
-      "venue": "melanieroger",
-      "title": "Kirstin Carlin / Julia Holderness / Gavin Hurley Other People's Flowers 26th Aug – 20th",
-      "date": "2026-09-21",
-      "kind": "opening",
-      "url": "https://melanierogergallery.com/exhibitions/other-peoples-flowers",
-      "desc": "Kirstin Carlin / Julia Holderness / Gavin Hurley Other People's Flowers 26th Aug – 20th Sep 2026"
     },
     {
       "venue": "teuru",
@@ -1884,15 +1822,6 @@ window.EVENTS = {
       "url": "https://mairangiarts.co.nz/events/nzkoreanartistssoc/",
       "desc": "Wind & Light-NZ Korean Artists Association Main Gallery On View: Saturday 26 September – Sunday 11 October The NZ Korean Artists Society Incorporated is proud to present our regula",
       "end": "2026-10-11"
-    },
-    {
-      "venue": "maritime",
-      "title": "events October School Holidays | Island Explorer: Kiribati",
-      "date": "2026-09-28",
-      "kind": "exhibition",
-      "url": "https://www.maritimemuseum.co.nz/events/october-school-holidays-or-island-explorer-kiribati",
-      "desc": "events October School Holidays | Island Explorer: Kiribati 28 Sep – 9 Oct",
-      "end": "2026-10-09"
     },
     {
       "venue": "teuru",
@@ -2087,16 +2016,6 @@ window.EVENTS = {
       "url": "https://www.internationalartcentre.co.nz/auctions/4-mapmch",
       "desc": "Live Now Collectable Online Auction • 13 - 19 October 2026",
       "end": "2026-10-19"
-    },
-    {
-      "venue": "aag",
-      "title": "Members | Up close: Love and drama Workshops Members $40",
-      "date": "2026-10-14",
-      "kind": "workshop",
-      "url": "https://www.aucklandartgallery.com/visit/events/members-up-close-love-and-drama",
-      "desc": "Members | Up close: Love and drama Workshops 14 Oct 2026 - 18 Nov 2026 Members $40 Learn more Learn more",
-      "end": "2026-11-18",
-      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
     },
     {
       "venue": "gowlangsford",
@@ -2337,6 +2256,17 @@ window.EVENTS = {
       "end": "2026-11-21"
     },
     {
+      "venue": "museum",
+      "title": "Explore stories across science, culture and the natural world in our range of current and upcoming exhibitions",
+      "date": "2026-10-24",
+      "kind": "workshop",
+      "url": "https://www.aucklandmuseum.com/your-museum/membership/membership-types",
+      "desc": "Current exhibitions Explore stories across science, culture and the natural world in our range of current and upcoming exhibitions. Remember, Museum Members get unlimited free acce",
+      "end": "2027-04-26",
+      "price": "free",
+      "img": "https://archiveassets.aucklandmuseum.com/v1/attachments/yo/your-museum--membership--membership-types--members600x400.gif"
+    },
+    {
       "venue": "timeout",
       "title": "Book Launch: Dido Edge by Bianca Parker Saturday, 7:00 PM 8:30 PM Time Out Bookstore Ltd (map) Google Calendar",
       "date": "2026-10-24",
@@ -2352,22 +2282,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.motat.nz/events/nga-mirumiru-bubbles-2026/",
       "desc": "Event Family Currently on Ngā Mirumiru Bubbles Saturday 24 - Monday 26 October 2026 View more"
-    },
-    {
-      "venue": "poetrylive",
-      "title": "Poetry Live — open mic (every Tuesday)",
-      "zh": "Poetry Live 开放麦（每周二）",
-      "date": "2026-10-27",
-      "kind": "reading",
-      "url": "https://www.thirtynine.co.nz/event-list"
-    },
-    {
-      "venue": "hawkins",
-      "title": "Digger",
-      "date": "2026-10-28",
-      "kind": "gig",
-      "url": "https://www.hawkinstheatre.co.nz/films/digger/",
-      "desc": "Digger 28 Oct - 10:00am 129 mins"
     },
     {
       "venue": "melanieroger",
@@ -2388,15 +2302,6 @@ window.EVENTS = {
       "end": "2026-11-01"
     },
     {
-      "venue": "pumphouse",
-      "title": "Noteworthy Choir Presents Noteworthy: On Broadway Musical Theatre Magic... and the choir you cannot stop heari",
-      "date": "2026-10-29",
-      "kind": "opening",
-      "url": "https://pumphouse.co.nz/whats-on/show/noteworthy-on-broadway/",
-      "desc": "Noteworthy Choir Presents Noteworthy: On Broadway Musical Theatre Magic... and the choir you cannot stop hearing about! 29-30 October 2026 Get tickets Details",
-      "end": "2026-10-30"
-    },
-    {
       "venue": "tepou",
       "title": "Tāke Kurī The Dog Tax Rebellion",
       "date": "2026-10-29",
@@ -2404,14 +2309,6 @@ window.EVENTS = {
       "url": "https://www.tepoutheatre.nz/take-kuri-the-dog-tax-rebellion/",
       "desc": "Tāke Kurī The Dog Tax Rebellion 29 Oct 01 Nov",
       "end": "2026-11-01"
-    },
-    {
-      "venue": "mothership",
-      "title": "OvO (ITALY) NZ TOUR",
-      "date": "2026-10-30",
-      "kind": "gig",
-      "url": "https://www.themothership.co.nz/events/ovo-nz-tour/auckland/the-mothership",
-      "desc": "OvO (ITALY) NZ TOUR OCT 30 BUY TICKETS"
     },
     {
       "venue": "powerstation",
@@ -2428,14 +2325,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.artbythesea.co.nz/",
       "desc": "Opening: 3pm Saturday 31 October 2026"
-    },
-    {
-      "venue": "britomart",
-      "title": "Britomart Saturday Markets",
-      "zh": "Britomart 周六集市",
-      "date": "2026-10-31",
-      "kind": "market",
-      "url": "#"
     },
     {
       "venue": "dolphin",
@@ -2461,30 +2350,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://lakehousearts.org.nz/tag/community/",
       "desc": "community Lake House After Dark – Saturday 31st October 2026 (R +18 Event) Saturday 31 October 6pm-11pm . Learn More"
-    },
-    {
-      "venue": "mothership",
-      "title": "LOST NIGHTCLUBS PRESENTS: TIMEWARP GALA",
-      "date": "2026-10-31",
-      "kind": "gig",
-      "url": "https://www.themothership.co.nz/events/timewarp-gala-lost-nightclubs/auckland/the-mothership",
-      "desc": "LOST NIGHTCLUBS PRESENTS: TIMEWARP GALA OCT 31 BUY TICKETS"
-    },
-    {
-      "venue": "ostend",
-      "title": "Ostend Market (Waiheke)",
-      "zh": "Ostend 集市（激流岛，周六）",
-      "date": "2026-10-31",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "otaramarket",
-      "title": "Ōtara Flea Market",
-      "zh": "Ōtara 周六集市",
-      "date": "2026-10-31",
-      "kind": "market",
-      "url": "#"
     },
     {
       "venue": "pumphouse",
@@ -2530,14 +2395,6 @@ window.EVENTS = {
       "end": "2026-12-23"
     },
     {
-      "venue": "avondale",
-      "title": "Avondale Sunday Markets",
-      "zh": "Avondale 周日集市",
-      "date": "2026-11-01",
-      "kind": "market",
-      "url": "#"
-    },
-    {
       "venue": "powerstation",
       "title": "Omnipotent Youth Society",
       "date": "2026-11-01",
@@ -2563,17 +2420,6 @@ window.EVENTS = {
     },
     {
       "venue": "upstairs",
-      "title": "Current & Upcoming Exhibitions & Events ETENA Fest Sun, 1:00 pm Mon, 2:00 pm The Upstairs Art Gallery (map) Go",
-      "date": "2026-11-01",
-      "kind": "exhibition",
-      "url": "https://www.upstairs.org.nz/events/2026/11/1/etena-fest-2026",
-      "desc": "Current & Upcoming Exhibitions & Events Nov 1 to 30 Nov ETENA Fest 2026 Sun, 1 Nov 2026 1:00 pm Mon, 30 Nov 2026 2:00 pm The Upstairs Art Gallery (map) Google Calendar ICS Etena Fe",
-      "end": "2027-02-07",
-      "price": "free",
-      "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/64b1cd68df7dc7166e295b05/1689374056814/Upstairs+Gallery+logo.jpg?format=1500w"
-    },
-    {
-      "venue": "upstairs",
       "title": "ETENA Fest Sun, 1:00 pm Mon, 2:00 pm The Upstairs Art Gallery (map) Google Calendar ICS Etena Fest, a festival",
       "date": "2026-11-01",
       "kind": "workshop",
@@ -2581,6 +2427,16 @@ window.EVENTS = {
       "desc": "Nov 1 to 30 Nov ETENA Fest 2026 Sun, 1 Nov 2026 1:00 pm Mon, 30 Nov 2026 2:00 pm The Upstairs Art Gallery (map) Google Calendar ICS Etena Fest, a festival of dance, performance and",
       "end": "2026-11-30",
       "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/64b1cd68df7dc7166e295b05/1689374056814/Upstairs+Gallery+logo.jpg?format=1500w"
+    },
+    {
+      "venue": "depot",
+      "title": "DEPOT Te Whare Toi A vibrant arts hub supporting artists and makers Exhibitions & Events Workshops & Classes D",
+      "date": "2026-11-03",
+      "kind": "workshop",
+      "url": "https://depotartspace.co.nz/depot-whats-on/",
+      "desc": "DEPOT Te Whare Toi A vibrant arts hub supporting artists and makers Exhibitions & Events Workshops & Classes Depot Reveal 30 years of DEPOT. 180+ artists. One very special celebrat",
+      "end": "2026-12-16",
+      "price": "free"
     },
     {
       "venue": "foenander",
@@ -2618,21 +2474,21 @@ window.EVENTS = {
       "end": "2026-11-07"
     },
     {
+      "venue": "tepou",
+      "title": "Nohonga Creative Residencies",
+      "date": "2026-11-05",
+      "kind": "exhibition",
+      "url": "https://www.tepoutheatre.nz/nohonga-2027-creative-residencies/",
+      "desc": "Nohonga 2027 Creative Residencies 05 Nov 13 Dec",
+      "end": "2026-12-13"
+    },
+    {
       "venue": "twng",
       "title": "Upcoming School of Art & Design Student Exhibition | Te Hiringa Wai A Creative Current",
       "date": "2026-11-05",
       "kind": "opening",
       "url": "https://ngutukaka.nz/exhibitions/ad26",
       "desc": "Upcoming 05 Nov — 07 Nov 2026 School of Art & Design Student Exhibition 2026 | Te Hiringa Wai A Creative Current Read more",
-      "end": "2026-11-07"
-    },
-    {
-      "venue": "neckofthewoods",
-      "title": "Malaa (House Set)",
-      "date": "2026-11-06",
-      "kind": "gig",
-      "url": "https://neckofthewoods.co.nz/events/malaa",
-      "desc": "6 November 2026 – 7 November 2026 Malaa (House Set) 6 November 2026 – 7 November 2026 6 November 2026 – 7 November 2026",
       "end": "2026-11-07"
     },
     {
@@ -2644,14 +2500,6 @@ window.EVENTS = {
       "url": "#"
     },
     {
-      "venue": "hawkins",
-      "title": "8Count Dance studio presents Showcase",
-      "date": "2026-11-07",
-      "kind": "workshop",
-      "url": "https://www.hawkinstheatre.co.nz/theatre-events/8count-dance-studio-presents-2026-showcase/",
-      "desc": "8Count Dance studio presents 2026 Showcase 07 Nov - 1:00 & 4:00pm"
-    },
-    {
       "venue": "motat",
       "title": "Event Family Bricks and Blocks 7 - ︳10am - 4pm View more",
       "date": "2026-11-07",
@@ -2659,14 +2507,6 @@ window.EVENTS = {
       "url": "https://www.motat.nz/events/bricks-and-blocks-2026/",
       "desc": "Event Family Bricks and Blocks 7 - 8 November ︳10am - 4pm View more",
       "end": "2026-11-08"
-    },
-    {
-      "venue": "mothership",
-      "title": "DEEP DARK AND DANGEROUS PRESENTS: TRUTH",
-      "date": "2026-11-07",
-      "kind": "gig",
-      "url": "https://www.themothership.co.nz/events/truth-nov-7/auckland/the-mothership",
-      "desc": "DEEP DARK AND DANGEROUS PRESENTS: TRUTH NOV 07 BUY TICKETS"
     },
     {
       "venue": "ostend",
@@ -2810,15 +2650,6 @@ window.EVENTS = {
       "end": "2026-11-15"
     },
     {
-      "venue": "corban",
-      "title": "Gallery activity: Curator Tours Fri",
-      "date": "2026-11-13",
-      "kind": "opening",
-      "url": "https://ceac.org.nz/events/gallery-activity/curator-tours",
-      "desc": "Gallery activity: Curator Tours Fri 13 Nov 2026",
-      "img": "https://ceac.org.nz/media/thumbs/uploads/2026_04/IMG_4692_2_copy.png.1200x630_q80_crop-smart.png"
-    },
-    {
       "venue": "howicklittle",
       "title": "HLT Presents Native Gardens Directed by Ben Egan Show Details",
       "date": "2026-11-13",
@@ -2826,15 +2657,6 @@ window.EVENTS = {
       "url": "https://hlt.nz/whats-on/events-calendar/native-gardens/",
       "desc": "HLT Presents Native Gardens Directed by Ben Egan 13 November to 4 December Show Details",
       "end": "2026-12-04"
-    },
-    {
-      "venue": "neckofthewoods",
-      "title": "STAR MONSTER (USA): THE CRUNCH DOWN UNDER TOUR",
-      "date": "2026-11-13",
-      "kind": "gig",
-      "url": "https://neckofthewoods.co.nz/events/star-monster",
-      "desc": "13 November 2026 – 14 November 2026 STAR MONSTER (USA): THE CRUNCH DOWN UNDER TOUR 13 November 2026 – 14 November 2026 13 November 2026 – 14 November 2026",
-      "end": "2026-11-14"
     },
     {
       "venue": "upstairs",
@@ -2867,49 +2689,12 @@ window.EVENTS = {
       "img": "https://cdn.aucklandunlimited.com/aag/assets/media/whare-haura-1x1.jpg"
     },
     {
-      "venue": "aotea",
-      "title": "Back to the 80s",
-      "date": "2026-11-14",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/show/aklphil26-back-to-the-80s",
-      "desc": "Experience Back To The 80s with the Auckland Philharmonia in the Aotea Centre. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/aklphil-80s-512x363-auckland-live.jpg"
-    },
-    {
       "venue": "britomart",
       "title": "Britomart Saturday Markets",
       "zh": "Britomart 周六集市",
       "date": "2026-11-14",
       "kind": "market",
       "url": "#"
-    },
-    {
-      "venue": "brucemason",
-      "title": "Best Comedy Show on Earth",
-      "date": "2026-11-14",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/show/best-comedy-show-on-earth",
-      "desc": "Experience the Best Comedy Show on Earth live at the Bruce Mason Centre. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/best-comedy-show-on-earth-512x363-auckland-live.jpg"
-    },
-    {
-      "venue": "galatos",
-      "title": "Otaal &#038; Sandy Nagra &#8211; 1 of 1 Tour",
-      "date": "2026-11-14",
-      "kind": "opening",
-      "url": "https://galatos.co.nz/live/otall-sandy-nagra-1-on-1-tour/",
-      "desc": "Otaal &#038; Sandy Nagra &#8211; 1 of 1 Tour",
-      "img": "https://galatos.co.nz/wp-content/uploads/2026/10/revised-poster-scaled.jpg",
-      "price": "paid"
-    },
-    {
-      "venue": "howicklittle",
-      "title": "The season View entire season HLT Presents Fireflies Directed by Tracey Holdsworth , 8pm Book Now Show Details",
-      "date": "2026-11-14",
-      "kind": "gig",
-      "url": "https://hlt.nz/whats-on/",
-      "desc": "The 2026 season View entire season HLT Presents Fireflies Directed by Tracey Holdsworth 14 November - 5 December, 8pm Book Now Show Details HLT & the St Andrew's Big Band present J",
-      "end": "2027-01-22"
     },
     {
       "venue": "howicklittle",
@@ -2972,26 +2757,9 @@ window.EVENTS = {
       "desc": "Greentea Peng 14 Nov 2026 Show & ticket info"
     },
     {
-      "venue": "townhall",
-      "title": "Enigma",
-      "date": "2026-11-14",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/show/nzso26-enigma",
-      "desc": "Experience Enigma with the New Zealand Symphony Orchestra. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/nzso26-enigma-512x363-auckland-live.jpg"
-    },
-    {
       "venue": "avondale",
       "title": "Avondale Sunday Markets",
       "zh": "Avondale 周日集市",
-      "date": "2026-11-15",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "lacigale",
-      "title": "La Cigale French Market (Sun)",
-      "zh": "La Cigale 法式集市（周日）",
       "date": "2026-11-15",
       "kind": "market",
       "url": "#"
@@ -3033,23 +2801,6 @@ window.EVENTS = {
       "desc": "SUN 15 NOV, 7 PM & SAT 28 NOV, 1:30 PM ETENA FEST at TE URU Te Uru is thrilled to host two performances within the 2026 Etena Fest programme. Learn more",
       "end": "2026-11-28",
       "img": "http://teuru.org.nz/cdn/shop/files/Rachelimage.jpg?v=1790199171"
-    },
-    {
-      "venue": "townhall",
-      "title": "Free Organ Concert Series: Jeremy Woodside (Christchurch)",
-      "date": "2026-11-15",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/show/free-organ-concert-series-jeremy-woodside-christchurch",
-      "desc": "Experience Jeremy Woodside as part of the Free Organ Concert Series. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/jeremy-woodside-512x363-auckland-live.jpg"
-    },
-    {
-      "venue": "tuningfork",
-      "title": "Sounds Fun for Kids with Suzy Cato and Parrot in the Pocket",
-      "date": "2026-11-15",
-      "kind": "opening",
-      "url": "https://www.tuningfork.co.nz/all-events/sounds-fun-for-kids-with-suzy-cato-and-parrot-in-the-pocket-tickets-ae1706045",
-      "desc": "Sounds Fun for Kids with Suzy Cato and Parrot in the Pocket 15 NOV 2026"
     },
     {
       "venue": "aag",
@@ -3114,15 +2865,7 @@ window.EVENTS = {
       "url": "https://gowlangsfordgallery.co.nz/exhibitions/543-to-touch-a-cloud-while-standing-on-the-andre-hemer/",
       "desc": "To touch a cloud while standing on the ground André Hemer 18 Nov - 24 Dec 2026 Auckland City Gow Langsford presents To touch a cloud while standing on the ground , an exhibition of",
       "end": "2026-12-24",
-      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-gowlangsford/usr/images/exhibitions/main_image_override/543/hemer_2026_installation-view_sam-hartnett_med-10-.jpg"
-    },
-    {
-      "venue": "teoro",
-      "title": "Pollywood Pasifika Film 242026 Te Oro Music and Arts Centre , Glen Innes, Auckland Wed 7:00pm Film Register",
-      "date": "2026-11-18",
-      "kind": "opening",
-      "url": "https://www.eventfinda.co.nz/2026/pollywood-pasifika-film-242026/auckland/glen-innes",
-      "desc": "Pollywood Pasifika Film 242026 Te Oro Music and Arts Centre , Glen Innes, Auckland Wed 18 Nov 7:00pm Film Register"
+      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-gowlangsford/usr/images/exhibitions/main_image_override/543/hemer_2026_installation-view_sam-hartnett_med-14-.jpg"
     },
     {
       "venue": "aag",
@@ -3135,16 +2878,6 @@ window.EVENTS = {
       "img": "https://cdn.aucklandunlimited.com/aag/assets/media/interactive-map-auckland-art-gallery.jpg"
     },
     {
-      "venue": "aag",
-      "title": "Open Late Festival Talks Performance Free",
-      "date": "2026-11-19",
-      "kind": "opening",
-      "url": "https://www.aucklandartgallery.com/visit/events/open-late",
-      "desc": "Open Late Festival Talks Performance 19 Nov 2026 Free Learn more Learn more",
-      "price": "free",
-      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
-    },
-    {
       "venue": "aotea",
       "title": "An Evening with Mary Beard",
       "date": "2026-11-19",
@@ -3152,14 +2885,6 @@ window.EVENTS = {
       "url": "https://www.aucklandlive.co.nz/show/an-evening-with-mary-beard",
       "desc": "Experience An Evening with Mary Beard at the Kiri Te Kanawa Theatre. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/marybeard-webpage-512x363-tf.jpg"
-    },
-    {
-      "venue": "basement",
-      "title": "Choose What You Pay Femmes and Thems – NOV, 8.30PM",
-      "date": "2026-11-19",
-      "kind": "opening",
-      "url": "https://basementtheatre.co.nz/blogs/whats-on/femmes-and-thems-november",
-      "desc": "Choose What You Pay Femmes and Thems – November 19 NOV, 8.30PM"
     },
     {
       "venue": "galatos",
@@ -3177,15 +2902,6 @@ window.EVENTS = {
       "desc": "Sammy Obeid &#8211; Live in NZ",
       "img": "https://galatos.co.nz/wp-content/uploads/2026/09/poster-with-v-logo-jpg.jpg",
       "price": "paid"
-    },
-    {
-      "venue": "teuru",
-      "title": "THU , 5-7PM Late Nights At Te Uru Join us on Thursday from 5pm as we open our doors",
-      "date": "2026-11-19",
-      "kind": "opening",
-      "url": "https://teuru.org.nz/products/late-nights-at-te-uru",
-      "desc": "THU 19 NOV, 5-7PM Late Nights At Te Uru Join us on Thursday 22 October from 5pm as we open our doors Learn more",
-      "img": "http://teuru.org.nz/cdn/shop/files/Late_Nights_f2734f23-30db-4b9f-8fdd-ea7589199f72.jpg?v=1793576703"
     },
     {
       "venue": "timeout",
@@ -3223,14 +2939,6 @@ window.EVENTS = {
       "desc": "Asian Comedy Takeover - November 20 NOV, 8.30PM"
     },
     {
-      "venue": "bigfan",
-      "title": "Gareth Thomas",
-      "date": "2026-11-20",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/tour/36010/Gareth-Thomas.utr",
-      "desc": "20 Nov Gareth Thomas"
-    },
-    {
       "venue": "dolphin",
       "title": "CALL GIRLS",
       "date": "2026-11-20",
@@ -3248,15 +2956,6 @@ window.EVENTS = {
       "desc": "events Can I Live? Film screening and climate discussion 20 Nov"
     },
     {
-      "venue": "sparkarena",
-      "title": "Jack Johnson: Surfilmusic Tour",
-      "date": "2026-11-20",
-      "kind": "opening",
-      "url": "https://www.sparkarena.co.nz/all-events",
-      "desc": "Jack Johnson: Surfilmusic Tour | 2026-11-20T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/e/t/l/b0dbfd04-0bfc-4050-823e-8f2967018d14.jpg"
-    },
-    {
       "venue": "townhall",
       "title": "Courtney Barnett",
       "date": "2026-11-20",
@@ -3264,13 +2963,6 @@ window.EVENTS = {
       "url": "https://www.aucklandlive.co.nz/show/courtney-barnett",
       "desc": "Experience Courtney Barnett live in the Auckland Town Hall. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/cb-512x363.jpg"
-    },
-    {
-      "venue": "whammy",
-      "title": "Same Name Confusion -",
-      "date": "2026-11-20",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
     },
     {
       "venue": "aag",
@@ -3281,7 +2973,7 @@ window.EVENTS = {
       "desc": "Tyrone Te Waa: Peka atu, Peka mai Exhibition 21 Nov 2026 - 24 Oct 2027 Free Learn more Learn more",
       "end": "2027-10-24",
       "price": "free",
-      "img": "https://cdn.aucklandunlimited.com/aag/assets/media/tyrone-te-waa-peka-atu-peka-mai-1x1.jpg"
+      "img": "https://cdn.aucklandunlimited.com/aag/assets/media/tyrone-te-waa-peka-atu-peka-mai-install-1x1.jpg"
     },
     {
       "venue": "aag",
@@ -3300,14 +2992,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://basementtheatre.co.nz/blogs/whats-on/the-excerpts",
       "desc": "The Excerpts 21 NOV, 3PM & 7PM"
-    },
-    {
-      "venue": "bigfan",
-      "title": "Grapehouse",
-      "date": "2026-11-21",
-      "kind": "gig",
-      "url": "https://moshtix.co.nz/v2/event/ode-to-her-single-release-party/202195?_gl=1*14i9r28*_gcl_au*NDI3MDkxMTE5LjE3OTM2NzAxMTU.*_ga*MTMyNjI2OTIxMy4xNzkzNjcwMTE1*_ga_2YH5MT34FP*czE3OTM2NzAxMTUkbzEkZzEkdDE3OTM2NzAxNjQkajExJGwwJGgw",
-      "desc": "21 Nov Grapehouse"
     },
     {
       "venue": "britomart",
@@ -3335,14 +3019,6 @@ window.EVENTS = {
       "desc": "Honouring Prince &#8230;10 years on",
       "img": "https://galatos.co.nz/wp-content/uploads/2026/09/Poster.jpg",
       "price": "paid"
-    },
-    {
-      "venue": "lacigale",
-      "title": "La Cigale French Market (Sat)",
-      "zh": "La Cigale 法式集市（周六）",
-      "date": "2026-11-21",
-      "kind": "market",
-      "url": "#"
     },
     {
       "venue": "mairangi",
@@ -3388,15 +3064,6 @@ window.EVENTS = {
       "url": "#"
     },
     {
-      "venue": "sparkarena",
-      "title": "Flight Of The Conchords",
-      "date": "2026-11-21",
-      "kind": "opening",
-      "url": "https://www.sparkarena.co.nz/all-events",
-      "desc": "Flight Of The Conchords | 2026-11-21T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/t/n/f/6739752d-3fbf-4aca-8514-f10b35d8ce06.jpg"
-    },
-    {
       "venue": "teoro",
       "title": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 6:00pm – more dates",
       "date": "2026-11-21",
@@ -3411,38 +3078,6 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.eventfinda.co.nz/2026/the-retro-event-nz-s-biggest-retro-gaming-collectibles-expo/auckland/manukau-city",
       "desc": "The Retro Event - NZ’s Biggest Retro Gaming & Collectibles Expo Due Drop Events Centre , Manukau City, Auckland Sat 21 Nov 10:00am"
-    },
-    {
-      "venue": "teoro",
-      "title": "Mhitr: Hedex & Eksman, Mozey, Simula, Amplify + More The Trusts Arena , Henderson, Auckland Sat 4:00pm",
-      "date": "2026-11-21",
-      "kind": "opening",
-      "url": "https://www.eventfinda.co.nz/2026/mhitr-hedex-eksman-mozey-simula-amplify-more-auckland/auckland/henderson",
-      "desc": "Mhitr: Hedex & Eksman, Mozey, Simula, Amplify + More The Trusts Arena , Henderson, Auckland Sat 21 Nov 4:00pm"
-    },
-    {
-      "venue": "teuru",
-      "title": "4PM Opening Event The Unidentified from RM Archives Please join us to celebrate the opening of The Unidentifie",
-      "date": "2026-11-21",
-      "kind": "opening",
-      "url": "https://teuru.org.nz/products/the-unidentified-from-rm-archives-copy",
-      "desc": "21 NOV, 4PM Opening Event The Unidentified from RM Archives Please join us to celebrate the opening of The Unidentified from RM Archives. Learn more",
-      "img": "http://teuru.org.nz/cdn/shop/files/Web_RM_archive.jpg?v=1793151913"
-    },
-    {
-      "venue": "tuningfork",
-      "title": "Rufus Rice",
-      "date": "2026-11-21",
-      "kind": "opening",
-      "url": "https://www.tuningfork.co.nz/all-events/rufus-rice-tickets-ae1637350",
-      "desc": "Rufus Rice 21 NOV 2026"
-    },
-    {
-      "venue": "whammy",
-      "title": "Fat Papi's EP Release Party -",
-      "date": "2026-11-21",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
     },
     {
       "venue": "avondale",
@@ -3489,6 +3124,15 @@ window.EVENTS = {
       "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/113/nchugh-large-frame-copy-s-.jpeg"
     },
     {
+      "venue": "lakehouse",
+      "title": "Becroft , exhibition (23rd) New Zealand Chinese Arts Exhibition Exhibition Dates - - , Sunday 5pm - Exhibition",
+      "date": "2026-11-24",
+      "kind": "exhibition",
+      "url": "https://lakehousearts.org.nz/tag/becroft/",
+      "desc": "Becroft , exhibition 2026 (23rd) New Zealand Chinese Arts Exhibition Exhibition Dates -24 November– 10 December 2026 - 22 November 2026, Sunday 5pm - Exhibition Celebration Event .",
+      "end": "2026-12-10"
+    },
+    {
       "venue": "poetrylive",
       "title": "Poetry Live — open mic (every Tuesday)",
       "zh": "Poetry Live 开放麦（每周二）",
@@ -3503,15 +3147,6 @@ window.EVENTS = {
       "kind": "gig",
       "url": "https://pumphouse.co.nz/whats-on/show/cyanblue-showcase-2026/",
       "desc": "CyanBlue Presents CyanBlue Showcase 2026 A vibrant student concert celebrating music, performance and creativity 24 November 2026 Get tickets Details"
-    },
-    {
-      "venue": "sparkarena",
-      "title": "Rise Against",
-      "date": "2026-11-24",
-      "kind": "opening",
-      "url": "https://www.sparkarena.co.nz/all-events",
-      "desc": "Rise Against | 2026-11-24T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/l/x/z/e79b7fdb-0703-4683-8925-fc78717cec48.jpg"
     },
     {
       "venue": "basement",
@@ -3549,21 +3184,21 @@ window.EVENTS = {
       "img": "http://melanierogergallery.com/media/cache/bb/3e/bb3e4d80c67500b320981e457d685167.jpg"
     },
     {
+      "venue": "michaellett",
+      "title": "Anoushka Akel On the Erratic",
+      "date": "2026-11-25",
+      "kind": "exhibition",
+      "url": "https://lett-thomas.com/exhibition/9315/",
+      "desc": "Anoushka Akel On the Erratic 25 November 2026 — 30 January 2027",
+      "end": "2027-01-30"
+    },
+    {
       "venue": "tuningfork",
       "title": "David Nihill - Taking Tangents Tour",
       "date": "2026-11-25",
       "kind": "opening",
       "url": "https://www.tuningfork.co.nz/all-events/david-nihill-tickets-ae1437738",
       "desc": "David Nihill - Taking Tangents Tour 25 NOV 2026 More Info"
-    },
-    {
-      "venue": "webbs",
-      "title": "Current & Upcoming Fine Jewels, Watches & Luxury Accessories Online Auction | 25— —Bidding Closing View Catalo",
-      "date": "2026-11-25",
-      "kind": "exhibition",
-      "url": "https://auctions.webbs.co.nz/auctions/catalog/id/1001",
-      "desc": "Current & Upcoming Fine Jewels, Watches & Luxury Accessories Online Auction | 25—30 November —Bidding Closing View Catalogue & Bid The Estate Online Auction | 27.11.26—01.12.26 —Bi",
-      "end": "2027-01-27"
     },
     {
       "venue": "brucemason",
@@ -3612,13 +3247,6 @@ window.EVENTS = {
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/mahler1-512x363-auckland-live.jpg"
     },
     {
-      "venue": "whammy",
-      "title": "Retro Valley - NZ Tour November 2026 -",
-      "date": "2026-11-26",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
-    },
-    {
       "venue": "basement",
       "title": "Hot New Jokes , 8.30PM",
       "date": "2026-11-27",
@@ -3635,23 +3263,6 @@ window.EVENTS = {
       "desc": "27 Nov Wolfshead Album Release Show"
     },
     {
-      "venue": "corban",
-      "title": "Community event: Twilight Xmas Market Fri",
-      "date": "2026-11-27",
-      "kind": "market",
-      "url": "https://ceac.org.nz/events/community-event/twilight-xmas-market",
-      "desc": "Community event: Twilight Xmas Market Fri 27 Nov 2026"
-    },
-    {
-      "venue": "corban",
-      "title": "Twilight Xmas Market Fri 4:30PM - 8:30PM Join us for another wonderful makers market at Corban Estate Arts Cen",
-      "date": "2026-11-27",
-      "kind": "workshop",
-      "url": "https://ceac.org.nz/events/community-event/twilight-xmas-market",
-      "desc": "Twilight Xmas Market Fri 27 Nov 2026 4:30PM - 8:30PM Join us for another wonderful makers market at Corban Estate Arts Centre, impeccably timed to find the perfect gifts for Christ",
-      "img": "https://ceac.org.nz/media/thumbs/uploads/2026_10/Twilight_Xmas_Market_Web.png.1200x630_q80_crop-smart.jpg"
-    },
-    {
       "venue": "howicklittle",
       "title": "HOLIDAY CLOSING AND REOPENING HOURS Season's greetings to subscribers, theatregoers and members. Please note t",
       "date": "2026-11-27",
@@ -3659,15 +3270,6 @@ window.EVENTS = {
       "url": "https://hlt.nz/about-us/news/holiday-closing-and-reopening-details/",
       "desc": "HOLIDAY CLOSING AND REOPENING HOURS 27 November 2026 Season's greetings to subscribers, theatregoers and members. Please note that the theatre office will be closed from 1.30pm on ",
       "end": "2027-01-21"
-    },
-    {
-      "venue": "sparkarena",
-      "title": "Two Door Cinema Club",
-      "date": "2026-11-27",
-      "kind": "opening",
-      "url": "https://www.sparkarena.co.nz/all-events",
-      "desc": "Two Door Cinema Club | 2026-11-27T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/h/s/z/85196007-ee02-4d17-9a78-d3a1a14f3425.png"
     },
     {
       "venue": "stpaulst",
@@ -3780,24 +3382,6 @@ window.EVENTS = {
       "end": "2027-02-05"
     },
     {
-      "venue": "corban",
-      "title": "Gallery activity: Stitch and share: An embroidery gathering Sat",
-      "date": "2026-11-28",
-      "kind": "opening",
-      "url": "https://ceac.org.nz/events/gallery-activity/stitch-and-share-an-embroidery-gathering",
-      "desc": "Gallery activity: Stitch and share: An embroidery gathering Sat 28 Nov 2026",
-      "img": "https://ceac.org.nz/media/thumbs/uploads/2026_09/IMG_7401.png.1200x630_q80_crop-smart.png"
-    },
-    {
-      "venue": "corban",
-      "title": "Stitch and share: An embroidery gathering With Lema Shamamba Sat 1:00PM - 2:30PM Come together to share a spac",
-      "date": "2026-11-28",
-      "kind": "opening",
-      "url": "https://ceac.org.nz/events/gallery-activity/stitch-and-share-an-embroidery-gathering",
-      "desc": "Stitch and share: An embroidery gathering With Lema Shamamba Sat 28 Nov 2026 1:00PM - 2:30PM Come together to share a space with exhibiting artist Lema Shamamba and learn through d",
-      "img": "https://ceac.org.nz/media/thumbs/uploads/2026_09/IMG_7401.png.1200x630_q80_crop-smart.png"
-    },
-    {
       "venue": "foenander",
       "title": "On Creation | Edgar Mansfield & Contemporary Sculpture A collaborative exhibition presented by Good Form and F",
       "date": "2026-11-28",
@@ -3835,7 +3419,7 @@ window.EVENTS = {
       "url": "https://gowlangsfordgallery.co.nz/exhibitions/539-always-song-in-the-water/",
       "desc": "Always Song in the Water 28 Nov 2026 - 30 Jan 2027 Onehunga Curated by Gregory O'Brien and Jaqui Knowles, Always Song in the Water explores the oceanic environment of Aotearoa and ",
       "end": "2027-01-30",
-      "img": "https://gowlangsfordgallery.co.nz/custom_images/1200x630c/usr/images/publications/main_image/81/pule_o-brien_2026_this-must-be-the-island_cover.jpg"
+      "img": "https://gowlangsfordgallery.co.nz/custom_images/1200x630c/usr/images/news/main_image/412/screenshot-2026-12-05-141531.png"
     },
     {
       "venue": "lacigale",
@@ -3896,6 +3480,16 @@ window.EVENTS = {
       "desc": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 28 Nov 6:00pm – more dates"
     },
     {
+      "venue": "tetoiuku",
+      "title": "Haere mai, welcome Telling unique stories of Tāmaki Makaurau clay heritage and iconic Crown Lynn Ceramics Exhi",
+      "date": "2026-11-28",
+      "kind": "workshop",
+      "url": "https://www.tetoiuku.org.nz/about-us/",
+      "desc": "Haere mai, welcome Telling unique stories of Tāmaki Makaurau clay heritage and iconic Crown Lynn Ceramics Exhibition Titirangi Potters' Annual Exhibition Saturday 28th Nov - 19th D",
+      "end": "2026-12-19",
+      "img": "https://www.tetoiuku.org.nz/wp-content/uploads/2020/11/tetoiuku.jpg"
+    },
+    {
       "venue": "tuningfork",
       "title": "YĪN YĪN",
       "date": "2026-11-28",
@@ -3954,6 +3548,16 @@ window.EVENTS = {
       "url": "https://theopenbook.co.nz/events/2026/11/12/xmas-stars-2026",
       "desc": "Christmas Star-making Workshop with Flax & Fibre Sunday, 29 November 2026 1:00 pm 4:00 pm 13:00 16:00 The Open Book (map) Google Calendar ICS Spend an afternoon making your own Chr",
       "end": "2026-12-13"
+    },
+    {
+      "venue": "artis",
+      "title": "Nicola Bennett In Season 1 - In Season On restraint, abandon and the art of being ready. There is a great deal",
+      "date": "2026-12-01",
+      "kind": "gig",
+      "url": "https://www.artisgallery.co.nz/exhibitions/137-nicola-bennett-in-season/",
+      "desc": "Nicola Bennett In Season 1 - 14 December 2026 In Season On restraint, abandon and the art of being ready. There is a great deal of restraint in painting with abandon. I don’t plan ",
+      "end": "2026-12-14",
+      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1490/usr/images/exhibitions/main_image_override/137/2d1a0805.jpg"
     },
     {
       "venue": "civic",
@@ -4024,15 +3628,6 @@ window.EVENTS = {
     },
     {
       "venue": "aotea",
-      "title": "The Royal New Zealand Ballet",
-      "date": "2026-12-03",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/event/royal-new-zealand-ballet",
-      "desc": "The 2027 season has been announced.  Subscribe now and save ! It is always a pleasure and delight to have Aotearoa New Zealand’s premier ballet company perform on Auckland Live’s s",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/rnzb27-1700x300.jpg"
-    },
-    {
-      "venue": "aotea",
       "title": "The Sleeping Beauty",
       "date": "2026-12-03",
       "kind": "gig",
@@ -4040,6 +3635,15 @@ window.EVENTS = {
       "end": "2026-12-12",
       "desc": "Experience The Sleeping Beauty by the Royal New Zealand Ballet live in the Aotea Centre. Visit aucklandlive.co.nz for more information on tickets and times.",
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/rnzb26-the-sleeping-beauty-512x363-v2.jpg"
+    },
+    {
+      "venue": "aotea",
+      "title": "The Royal New Zealand Ballet",
+      "date": "2026-12-03",
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/event/royal-new-zealand-ballet",
+      "desc": "The 2027 season has been announced.  Subscribe now and save ! It is always a pleasure and delight to have Aotearoa New Zealand’s premier ballet company perform on Auckland Live’s s",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/rnzb27-1700x300.jpg"
     },
     {
       "venue": "bigfan",
@@ -4053,9 +3657,10 @@ window.EVENTS = {
       "venue": "melanieroger",
       "title": "Summer",
       "date": "2026-12-03",
-      "kind": "opening",
+      "kind": "exhibition",
       "url": "https://melanierogergallery.com/exhibitions/summer-14",
       "desc": "Summer 3rd Dec – 5th Feb 2026",
+      "end": "2027-02-05",
       "img": "http://melanierogergallery.com/media/cache/4b/27/4b277df0a878998e5864a229b12c6d64.jpg"
     },
     {
@@ -4157,17 +3762,6 @@ window.EVENTS = {
       "desc": "4 DEC 2026 - 28 FEB 2027 Portage Ceramic Awards 2026 We are gearing up for another fantastic year of the Portage Ceramic Awards. Learn more",
       "end": "2027-02-28",
       "img": "http://teuru.org.nz/cdn/shop/files/Portage_awards.jpg?v=1795035696"
-    },
-    {
-      "venue": "timeout",
-      "title": "Book Launch: From Golden Bay to Gaza Friday, 6:00 PM 7:30 PM Mt Eden Village Centre Hall (map) Google Calendar",
-      "date": "2026-12-04",
-      "kind": "opening",
-      "url": "https://www.timeout.co.nz/upcoming-events/goldenbaytogaza2026",
-      "desc": "Dec 4 Book Launch: From Golden Bay to Gaza Friday, December 4, 2026 6:00 PM 7:30 PM Mt Eden Village Centre Hall (map) Google Calendar ICS Pre-Order Here View Event → Dec 7 Book Lau",
-      "end": "2026-12-07",
-      "price": "free",
-      "img": "http://static1.squarespace.com/static/6a6833bfaa215337aa7ea56a/6a68342caa215337aa7eb95c/6af2343d50cedb4b6722c536/1794260052794/From+Golden+Bay+to+Gaza+2026.png?format=1500w"
     },
     {
       "venue": "waihekegallery",
@@ -4452,13 +4046,51 @@ window.EVENTS = {
       "desc": "Chuckle Monsters Xmas Panto Covert Theatre , Ponsonby, Auckland Sun 6 Dec 11:00am – more dates"
     },
     {
+      "venue": "brucemason",
+      "title": "The Royal New Zealand Navy Band",
+      "date": "2026-12-07",
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/show/mm26-the-royal-new-zealand-navy-band",
+      "desc": "Experience The Royal New Zealand Navy Band live in the Bruce Mason Centre. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/royal-nz-navy-band25-512x363-auckland-live.jpg"
+    },
+    {
+      "venue": "powerstation",
+      "title": "Devin Townsend",
+      "date": "2026-12-07",
+      "kind": "exhibition",
+      "url": "https://www.powerstation.net.nz/shows/devin-townsend-mar-2027",
+      "desc": "Devin Townsend 28 Mar 2027 Show & ticket info",
+      "end": "2027-03-28"
+    },
+    {
       "venue": "timeout",
       "title": "Book Launch: The Chancy Now by C.k. Stead Monday, 5:00 PM 7:00 PM Mt Eden Village Centre (map) Google Calendar",
       "date": "2026-12-07",
       "kind": "opening",
       "url": "https://www.timeout.co.nz/upcoming-events/thechancynow2026",
       "desc": "Dec 7 Book Launch: The Chancy Now by C.k. Stead Monday, December 7, 2026 5:00 PM 7:00 PM Mt Eden Village Centre (map) Google Calendar ICS SHOP THE CHANCY NOW We'll be joined by Ste",
+      "price": "free",
       "img": "http://static1.squarespace.com/static/6a6833bfaa215337aa7ea56a/6a68342caa215337aa7eb95c/6afa6b776b6c3a05a6f87428/1794796731264/Stead-Chancy-invite.png?format=1500w"
+    },
+    {
+      "venue": "webbs",
+      "title": "Current & Upcoming The Summit: Hillary, Tenzing & Alfred Gregory on Everest Online Auction | 7— —Bidding Open ",
+      "date": "2026-12-07",
+      "kind": "exhibition",
+      "url": "https://auctions.webbs.co.nz/auctions/catalog/id/1022",
+      "desc": "Current & Upcoming The Summit: Hillary, Tenzing & Alfred Gregory on Everest Online Auction | 7—14 December —Bidding Open View Catalogue & Bid Art Online Online Auction | 4—9 Decemb",
+      "end": "2027-02-09"
+    },
+    {
+      "venue": "aag",
+      "title": "Lecture | Monuments with Hamza Walker Auditorium Free",
+      "date": "2026-12-08",
+      "kind": "opening",
+      "url": "https://www.aucklandartgallery.com/visit/plan-your-visit/interactive-gallery-map",
+      "desc": "Featured Lecture | Monuments with Hamza Walker 8 Dec 2026 Auditorium Free Learn more",
+      "price": "free",
+      "img": "https://cdn.aucklandunlimited.com/aag/assets/media/interactive-map-auckland-art-gallery.jpg"
     },
     {
       "venue": "aag",
@@ -4471,13 +4103,13 @@ window.EVENTS = {
       "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
     },
     {
-      "venue": "basement",
-      "title": "SILLY SEASON A Master of None: Brown Fala 8- , 6.30PM",
+      "venue": "brucemason",
+      "title": "Adam Kay",
       "date": "2026-12-08",
-      "kind": "opening",
-      "url": "https://basementtheatre.co.nz/blogs/whats-on/a-master-of-none-brown-fala",
-      "desc": "SILLY SEASON A Master of None: Brown Fala 8-12 DEC, 6.30PM",
-      "end": "2026-12-12"
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/show/adam-kay",
+      "desc": "Experience Adam Kay - Twas The Nightshift Before Christmas Live at the Bruce Mason Centre. Visit aucklandlive.co.nz for tickets, dates, and more information",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/adam-kay-alt-mobile-image.jpg"
     },
     {
       "venue": "poetrylive",
@@ -4494,7 +4126,7 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.sparkarena.co.nz/all-events",
       "desc": "BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN AUCKLAND | 2026-12-08T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/n/i/u/242e7075-69bf-49f8-86bb-8a107c55238f.jpg"
+      "img": "https://dynamicmedia.livenationinternational.com/d/w/l/dbdb7eb9-f328-4cf3-a6c6-fc1415231b96.jpg"
     },
     {
       "venue": "tuningfork",
@@ -4542,6 +4174,33 @@ window.EVENTS = {
       "kind": "gig",
       "url": "https://www.eventfinda.co.nz/2026/muckaround-comedy-ft-rhys-mathewson/auckland/morningside",
       "desc": "9 Dec Muckaround Comedy w/ Rhys Mathewson & More"
+    },
+    {
+      "venue": "lakehouse",
+      "title": "Becroft , exhibition , Ogle Call for Artworks! The Great Art Sale Tuesday - Thursday",
+      "date": "2026-12-09",
+      "kind": "exhibition",
+      "url": "https://lakehousearts.org.nz/tag/becroft/",
+      "desc": "Becroft , exhibition , Ogle Call for Artworks! The Great Art Sale 2026 Tuesday 9 December - Thursday 22 January . Learn More",
+      "end": "2027-01-22"
+    },
+    {
+      "venue": "powerstation",
+      "title": "Bilmuri",
+      "date": "2026-12-09",
+      "kind": "opening",
+      "url": "https://www.powerstation.net.nz/shows/bilmuri-dec-2026",
+      "desc": "Bilmuri 9 Dec 2026 Show & ticket info"
+    },
+    {
+      "venue": "sanderson",
+      "title": "Summer Exhibition -27 Sanderson are delighted to present their annual Summer Exhibition for - . The exhibition",
+      "date": "2026-12-09",
+      "kind": "exhibition",
+      "url": "https://www.sanderson.co.nz/exhibitions/489-summer-exhibition-2026-27/overview/",
+      "desc": "Summer Exhibition 2026-27 9 Dec 2026 - 7 Feb 2027 Sanderson are delighted to present their annual Summer Exhibition for 2026-2027. The exhibition brings together a selection of new",
+      "end": "2027-02-07",
+      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1962/usr/images/exhibitions/main_image_override/489/_dsf2934web_2.jpg"
     },
     {
       "venue": "tuningfork",
@@ -4601,6 +4260,23 @@ window.EVENTS = {
       "desc": "Für Elise Nick Herd 10 - 23 Dec 2026 Read more",
       "end": "2026-12-23",
       "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/115/flesh-flowers.jpg"
+    },
+    {
+      "venue": "powerstation",
+      "title": "The Pharcyde",
+      "date": "2026-12-10",
+      "kind": "opening",
+      "url": "https://www.powerstation.net.nz/shows/pharcyde-dec-2026",
+      "desc": "The Pharcyde 10 Dec 2026 Show & ticket info"
+    },
+    {
+      "venue": "qtheatre",
+      "title": "10 - Comedy Rhys Mathewson: The Up To Speed Tour Rhys Mathewson is bringing an all killer no filler, comedy to",
+      "date": "2026-12-10",
+      "kind": "opening",
+      "url": "https://www.qtheatre.co.nz/shows/rhys-mathewson-speed-tour",
+      "desc": "10 - 11 Dec 2026 Comedy Rhys Mathewson: The Up To Speed Tour Rhys Mathewson is bringing an all killer no filler, comedy tour de force to Q Theatre. “Mathewson remains at the top of",
+      "end": "2026-12-11"
     },
     {
       "venue": "tuningfork",
@@ -4663,6 +4339,15 @@ window.EVENTS = {
     },
     {
       "venue": "howicklittle",
+      "title": "The season View entire season HLT & the St Andrew's Big Band present Joyful, Joyful Directed by Hamish Arthur ",
+      "date": "2026-12-11",
+      "kind": "gig",
+      "url": "https://hlt.nz/whats-on/",
+      "desc": "The 2026 season View entire season HLT & the St Andrew's Big Band present Joyful, Joyful Directed by Hamish Arthur 11-12 December, 7pm Book Now Show Details Pev Next The 2027 seaso",
+      "end": "2027-01-22"
+    },
+    {
+      "venue": "howicklittle",
       "title": "HLT & the St Andrew's Big Band present Joyful, Joyful Directed by Hamish Arthur 11- , 7pm Book Now Show Detail",
       "date": "2026-12-11",
       "kind": "gig",
@@ -4706,6 +4391,14 @@ window.EVENTS = {
       "img": "https://pumphouse.co.nz/wp-content/uploads/2026/09/43746194-1-712x521.jpg"
     },
     {
+      "venue": "qtheatre",
+      "title": "Comedy Pritish Narula Live Join Pritish Narula for a night of stand-up at Q Theatre, presented by Kiwi Ora Com",
+      "date": "2026-12-11",
+      "kind": "gig",
+      "url": "https://www.qtheatre.co.nz/shows/pritish-narula-live",
+      "desc": "11 Dec 2026 Comedy Pritish Narula Live Join Pritish Narula for a night of stand-up at Q Theatre, presented by Kiwi Ora Community Trust."
+    },
+    {
       "venue": "sparkarena",
       "title": "BNZ Breakers v Sydney Kings",
       "date": "2026-12-11",
@@ -4721,6 +4414,14 @@ window.EVENTS = {
       "kind": "market",
       "url": "https://www.eventfinda.co.nz/2017/kaukapakapa-village-market/auckland/kaukapakapa",
       "desc": "Twilight Christmas Market Helensville Showgrounds , Helensville, Auckland Fri 11 Dec 4:00pm – more dates"
+    },
+    {
+      "venue": "tepou",
+      "title": "Through The Fire Kiki Ball",
+      "date": "2026-12-11",
+      "kind": "gig",
+      "url": "https://www.tepoutheatre.nz/through-the-fire-kiki-ball/",
+      "desc": "Through The Fire Kiki Ball 11 Dec 11 Dec"
     },
     {
       "venue": "townhall",
@@ -4770,15 +4471,6 @@ window.EVENTS = {
       "date": "2026-12-12",
       "kind": "market",
       "url": "#"
-    },
-    {
-      "venue": "civic",
-      "title": "Come Together: Big End of Year Bash",
-      "date": "2026-12-12",
-      "kind": "gig",
-      "url": "https://www.aucklandlive.co.nz/show/come-together-big-end-of-year-bash",
-      "desc": "Celebrate the end of the year at Come Together in The Civic. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
-      "img": "https://cdn.aucklandunlimited.com/live/assets/media/come-together-end-of-year26-512x363-auckland-live.jpg"
     },
     {
       "venue": "corban",
@@ -4840,7 +4532,8 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.maritimemuseum.co.nz/events/christmas-sailing-with-mrs-claus",
       "desc": "events Christmas Sailing with Mrs Claus 12–13 Dec",
-      "end": "2026-12-13"
+      "end": "2026-12-13",
+      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/mrs-claus-sailing-web-sq.jpg"
     },
     {
       "venue": "maritime",
@@ -4849,7 +4542,8 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.maritimemuseum.co.nz/events/pununga-pohewa-waka-of-dreams-or-pompom-making",
       "desc": "events Pununga Pohewa Waka of Dreams | Pompom making 12–13 Dec",
-      "end": "2026-12-13"
+      "end": "2026-12-13",
+      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/pompom-making-1.jpg"
     },
     {
       "venue": "mothership",
@@ -4901,6 +4595,30 @@ window.EVENTS = {
       "url": "#"
     },
     {
+      "venue": "qtheatre",
+      "title": "Event Christmas Stories with R.A. Spratt High energy, action-packed, side-splittingly, hilarious storytelling",
+      "date": "2026-12-12",
+      "kind": "opening",
+      "url": "https://www.qtheatre.co.nz/shows/christmas-stories-ra-spratt",
+      "desc": "12 Dec 2026 Event Christmas Stories with R.A. Spratt High energy, action-packed, side-splittingly, hilarious storytelling"
+    },
+    {
+      "venue": "qtheatre",
+      "title": "Event Webworm Live David Farrier and guests look back at in journalism: the good, the bad, the weird",
+      "date": "2026-12-12",
+      "kind": "gig",
+      "url": "https://www.qtheatre.co.nz/shows/webworm-live-2026",
+      "desc": "12 Dec 2026 Event Webworm Live 2026 David Farrier and guests look back at 2026 in journalism: the good, the bad, the weird."
+    },
+    {
+      "venue": "qtheatre",
+      "title": "Comedy Chonny: A Family Gathering Chonny is taking his storytelling and chaos from YouTube to the stage for hi",
+      "date": "2026-12-12",
+      "kind": "opening",
+      "url": "https://www.qtheatre.co.nz/shows/chonny-family-gathering",
+      "desc": "12 Dec 2026 Comedy Chonny: A Family Gathering Chonny is taking his storytelling and chaos from YouTube to the stage for his first-ever New Zealand stand-up show. Come laugh and joi"
+    },
+    {
       "venue": "sparkarena",
       "title": "A$AP Rocky: Don't Be Dumb World Tour",
       "date": "2026-12-12",
@@ -4916,6 +4634,25 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.eventfinda.co.nz/2026/tknd-vol-3/auckland/glen-innes",
       "desc": "TKND Vol 3 Te Oro Music and Arts Centre , Glen Innes, Auckland Sat 12 Dec 12:00pm Dance Buy Tickets"
+    },
+    {
+      "venue": "teoro",
+      "title": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 6:00pm – more dates",
+      "date": "2026-12-12",
+      "kind": "opening",
+      "url": "https://www.eventfinda.co.nz/2024/men-of-steel-nzs-ultimate-male-revue-show/auckland",
+      "desc": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 12 Dec 6:00pm – more dates"
+    },
+    {
+      "venue": "upstairs",
+      "title": "Current & Upcoming Exhibitions & Events Emerging Artist Awards Sat, 5:00 pm Sun, 4:00 pm The Upstairs Art Gall",
+      "date": "2026-12-12",
+      "kind": "exhibition",
+      "url": "https://www.upstairs.org.nz/events/2026/12/12/emerging-artist-awards-2026",
+      "desc": "Current & Upcoming Exhibitions & Events Dec 12 to 17 Jan Emerging Artist Awards 2026 Sat, 12 Dec 2026 5:00 pm Sun, 17 Jan 2027 4:00 pm The Upstairs Art Gallery (map) Google Calenda",
+      "end": "2027-02-08",
+      "price": "free",
+      "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/6ac2d83158e078181c620520/1791154239551/New+Dates+EAA+2026.jpg?format=1500w"
     },
     {
       "venue": "upstairs",
@@ -4951,6 +4688,22 @@ window.EVENTS = {
       "url": "https://www.sparkarena.co.nz/all-events",
       "desc": "A Perfect Circle | 2026-12-13T00:00:00Z | Spark Arena",
       "img": "https://dynamicmedia.livenationinternational.com/h/w/j/70d94ad7-265f-40e5-a719-ba986a3b4068.png"
+    },
+    {
+      "venue": "teoro",
+      "title": "Chuckle Monsters Xmas Panto Covert Theatre , Ponsonby, Auckland Sun 11:00am",
+      "date": "2026-12-13",
+      "kind": "opening",
+      "url": "https://www.eventfinda.co.nz/2026/chuckle-monsters-xmas-panto/auckland/ponsonby",
+      "desc": "Chuckle Monsters Xmas Panto Covert Theatre , Ponsonby, Auckland Sun 13 Dec 11:00am"
+    },
+    {
+      "venue": "tepou",
+      "title": "Pūrākau",
+      "date": "2026-12-13",
+      "kind": "gig",
+      "url": "https://www.tepoutheatre.nz/purakau/",
+      "desc": "Pūrākau 13 Dec 13 Dec"
     },
     {
       "venue": "townhall",
@@ -5022,6 +4775,24 @@ window.EVENTS = {
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/guenther-steiner-512x363-auckland-live.jpg"
     },
     {
+      "venue": "qtheatre",
+      "title": "16 - Theatre Little Shop of Horrors Little Joke Productions is proud to present the classic and beloved musica",
+      "date": "2026-12-16",
+      "kind": "workshop",
+      "url": "https://www.qtheatre.co.nz/shows/little-shop-horrors",
+      "desc": "16 - 20 Dec 2026 Theatre Little Shop of Horrors Little Joke Productions is proud to present the classic and beloved musical 'Little Shop of Horrors'",
+      "end": "2026-12-20"
+    },
+    {
+      "venue": "qtheatre",
+      "title": "16 - Comedy Werewolf The international cult hit and Auckland Arts Festival sold-out show returns, blending com",
+      "date": "2026-12-16",
+      "kind": "opening",
+      "url": "https://www.qtheatre.co.nz/shows/werewolf",
+      "desc": "16 - 20 Dec 2026 Comedy Werewolf The international cult hit and Auckland Arts Festival sold-out show returns, blending comedy and thriller, in an immersive world of suspicion and s",
+      "end": "2026-12-20"
+    },
+    {
       "venue": "sparkarena",
       "title": "WWE Live",
       "date": "2026-12-17",
@@ -5031,12 +4802,37 @@ window.EVENTS = {
       "img": "https://dynamicmedia.livenationinternational.com/k/s/o/8d2860f4-749e-477a-8593-5061b886c043.jpg"
     },
     {
+      "venue": "stpaulst",
+      "title": "Upcoming Sarah Rose | The Temperamental Date Location Gallery 1",
+      "date": "2026-12-17",
+      "kind": "exhibition",
+      "url": "https://stpaulst.aut.ac.nz/exhibitions/sarah-rose-the-temperamental",
+      "desc": "Upcoming Sarah Rose | The Temperamental Date 17 Dec 2026 — 05 Mar 2027 Location Gallery 1",
+      "end": "2027-03-05"
+    },
+    {
       "venue": "tuningfork",
       "title": "Banks Arcade",
       "date": "2026-12-17",
       "kind": "opening",
       "url": "https://www.tuningfork.co.nz/all-events/banks-arcade-tickets-ae1376178",
       "desc": "Banks Arcade 17 DEC 2026"
+    },
+    {
+      "venue": "twng",
+      "title": "Upcoming Sarah Rose | The Temperamental",
+      "date": "2026-12-17",
+      "kind": "exhibition",
+      "url": "https://ngutukaka.nz/exhibitions/sarah-rose-the-temperamental",
+      "desc": "Upcoming 17 Dec 2026 — 05 Mar 2027 Sarah Rose | The Temperamental Read more",
+      "end": "2027-03-05"
+    },
+    {
+      "venue": "whammy",
+      "title": "Sweet Treats Punk Night #65 -",
+      "date": "2026-12-17",
+      "kind": "gig",
+      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
     },
     {
       "venue": "bigfan",
@@ -5048,11 +4844,11 @@ window.EVENTS = {
     },
     {
       "venue": "motat",
-      "title": "Event Family Christmas Lights 4-7, 11-14, 18- | 8pm-11pm View more",
+      "title": "Event Family Currently on Christmas Lights 4-7, 11-14, 18- | 8pm-11pm View more",
       "date": "2026-12-18",
       "kind": "opening",
       "url": "https://www.motat.nz/events/christmas-lights-2026/",
-      "desc": "Event Family Christmas Lights 2026 4-7, 11-14, 18-21 December 2026 | 8pm-11pm View more",
+      "desc": "Event Family Currently on Christmas Lights 2026 4-7, 11-14, 18-21 December 2026 | 8pm-11pm View more",
       "end": "2026-12-21"
     },
     {
@@ -5062,6 +4858,14 @@ window.EVENTS = {
       "kind": "opening",
       "url": "https://www.tuningfork.co.nz/all-events/head-lock-grave-tickets-ae1703376",
       "desc": "Head Lock Grave 18 DEC 2026"
+    },
+    {
+      "venue": "bigfan",
+      "title": "CROWDKILL CHRISTMAS w/ Late To Chelsea, Slow Rage, Starlet90, Scrum Reset",
+      "date": "2026-12-19",
+      "kind": "gig",
+      "url": "#",
+      "desc": "19 Dec CROWDKILL CHRISTMAS w/ Late To Chelsea, Slow Rage, Starlet90, Scrum Reset"
     },
     {
       "venue": "britomart",
@@ -5310,6 +5114,106 @@ window.EVENTS = {
       "desc": "Dec 31 New Year's Eve Movie Thursday, 31 December 2026 6:30 pm 8:30 pm The Upstairs Art Gallery (map) Google Calendar ICS Come and celebrate the end of 2026 with us! To give back t",
       "price": "free",
       "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/64b1cd68df7dc7166e295b05/1689374056814/Upstairs+Gallery+logo.jpg?format=1500w"
+    },
+    {
+      "venue": "aag",
+      "title": "Kids and whānau create Workshops Free",
+      "date": "2027-01-01",
+      "kind": "workshop",
+      "url": "https://www.aucklandartgallery.com/visit/events/kids-and-whanau-create",
+      "desc": "Kids and whānau create Workshops 1 Jan 2026 - 31 Dec 2026 Free Learn more Learn more",
+      "price": "free",
+      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
+    },
+    {
+      "venue": "britomart",
+      "title": "Britomart Saturday Markets",
+      "zh": "Britomart 周六集市",
+      "date": "2027-01-02",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "lacigale",
+      "title": "La Cigale French Market (Sat)",
+      "zh": "La Cigale 法式集市（周六）",
+      "date": "2027-01-02",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "ostend",
+      "title": "Ostend Market (Waiheke)",
+      "zh": "Ostend 集市（激流岛，周六）",
+      "date": "2027-01-02",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "otaramarket",
+      "title": "Ōtara Flea Market",
+      "zh": "Ōtara 周六集市",
+      "date": "2027-01-02",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "avondale",
+      "title": "Avondale Sunday Markets",
+      "zh": "Avondale 周日集市",
+      "date": "2027-01-03",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "lacigale",
+      "title": "La Cigale French Market (Sun)",
+      "zh": "La Cigale 法式集市（周日）",
+      "date": "2027-01-03",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "sparkarena",
+      "title": "BNZ Breakers v Perth Wildcats",
+      "date": "2027-01-03",
+      "kind": "opening",
+      "url": "https://www.sparkarena.co.nz/all-events",
+      "desc": "BNZ Breakers v Perth Wildcats | 2027-01-03T00:00:00Z | Spark Arena",
+      "img": "https://dynamicmedia.livenationinternational.com/i/k/s/4c2cc0d8-38e3-45cd-87c2-322d9ecb3bcc.png"
+    },
+    {
+      "venue": "pumphouse",
+      "title": "The PumpHouse Theatre Presents Shakespeare in a Week! A one-week Shakespeare programme for ages 12-18 4- Get t",
+      "date": "2027-01-04",
+      "kind": "opening",
+      "url": "https://pumphouse.co.nz/whats-on/show/shakespeare-in-a-week-2027/",
+      "desc": "The PumpHouse Theatre Presents Shakespeare in a Week! A one-week Shakespeare programme for ages 12-18 4-8 January 2027 Get tickets Details",
+      "end": "2027-01-08",
+      "img": "https://pumphouse.co.nz/wp-content/uploads/2022/11/Mags.jpg"
+    },
+    {
+      "venue": "poetrylive",
+      "title": "Poetry Live — open mic (every Tuesday)",
+      "zh": "Poetry Live 开放麦（每周二）",
+      "date": "2027-01-05",
+      "kind": "reading",
+      "url": "https://www.thirtynine.co.nz/event-list"
+    },
+    {
+      "venue": "mothership",
+      "title": "LABRETTA SUEDE & THE MOTEL 07",
+      "date": "2027-01-06",
+      "kind": "gig",
+      "url": "https://www.themothership.co.nz/events/labretta-suede-the-motel-6/auckland/the-mothership",
+      "desc": "LABRETTA SUEDE & THE MOTEL 6 JAN 07 BUY TICKETS"
+    },
+    {
+      "venue": "whammy",
+      "title": "Tom Aspaul -",
+      "date": "2027-01-06",
+      "kind": "gig",
+      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
     }
   ]
 };
