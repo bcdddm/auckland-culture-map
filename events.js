@@ -1,6 +1,6 @@
 // 由 scraper/scrape.py 自动生成 — 请勿手改（手动条目放 scraper/manual_events.json）
 window.EVENTS = {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "sample": false,
   "items": [
     {
@@ -61,7 +61,7 @@ window.EVENTS = {
       "kind": "exhibition",
       "url": "https://foenandergalleries.co.nz/exhibitions/92-summer-exhibition/",
       "desc": "Summer Exhibition 28 Jan - 28 Feb 2026 Summer Exhibition 28th January - 28th February. Our annual Summer Exhibition is now open to view - with a the formal opening event taking pla",
-      "end": "2027-02-11",
+      "end": "2027-02-28",
       "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/92/michael-dell-2025-copy.jpg"
     },
     {
@@ -101,7 +101,7 @@ window.EVENTS = {
       "kind": "exhibition",
       "url": "https://www.upstairs.org.nz/events/2026/2/13/special-species-spotlight",
       "desc": "Feb 13 to 1 Mar Special Species Spotlight Fri, 13 Feb 2026 6:00 pm Sun, 1 Mar 2026 4:00 pm The Upstairs Art Gallery (map) Google Calendar ICS You are warmly invited to the opening ",
-      "end": "2027-02-13",
+      "end": "2027-03-01",
       "price": "free",
       "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/6986a10436d357787cc9763f/1770430732904/Special+Species+Spotlight+Square.jpg?format=1500w"
     },
@@ -124,6 +124,15 @@ window.EVENTS = {
       "desc": "Melbourne Art Fair 19 - 22 Feb 2026 Read more",
       "end": "2027-02-22",
       "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/95/1.jpg"
+    },
+    {
+      "venue": "openbook",
+      "title": "5:30 pm 17:30 Auckland Pride: Rainbow Reading Party Friday, 5:30 pm 8:00 pm 17:30 20:00 The Open Book (map) Go",
+      "date": "2026-02-27",
+      "kind": "reading",
+      "url": "https://theopenbook.co.nz/events/2026/02/27/rainbowereadingparty",
+      "desc": "Feb 27 5:30 pm 17:30 Auckland Pride: Rainbow Reading Party Friday, 27 February 2026 5:30 pm 8:00 pm 17:30 20:00 The Open Book (map) Google Calendar ICS For the second consecutive P",
+      "end": "2027-02-27"
     },
     {
       "venue": "harlequin",
@@ -1086,6 +1095,17 @@ window.EVENTS = {
     },
     {
       "venue": "maritime",
+      "title": "exhibitions Our Ocean of Islands Free",
+      "date": "2026-08-15",
+      "kind": "exhibition",
+      "url": "https://www.maritimemuseum.co.nz/exhibitions/our-ocean-of-islands",
+      "desc": "exhibitions Our Ocean of Islands 15 Aug – 1 Mar Free",
+      "end": "2027-03-01",
+      "price": "free",
+      "img": "https://cdn.aucklandunlimited.com/maritime/assets/media/oooi-web-banner.webp"
+    },
+    {
+      "venue": "maritime",
       "title": "Our Ocean of Islands",
       "zh": "《我们的岛屿之海》",
       "kind": "exhibition",
@@ -1533,15 +1553,6 @@ window.EVENTS = {
       "end": "2026-10-10"
     },
     {
-      "venue": "gowlangsford",
-      "title": "Recent Editions Group Exhibition Auckland City This focused presentation brings together a selection of recent",
-      "date": "2026-09-16",
-      "kind": "exhibition",
-      "url": "https://gowlangsfordgallery.co.nz/exhibitions/544-recent-editions-group-exhibition/",
-      "desc": "Recent Editions Group Exhibition 16 Sep - 10 Oct 2026 Auckland City This focused presentation brings together a selection of recent editions and works on paper by represented artis",
-      "end": "2026-10-10"
-    },
-    {
       "venue": "rmgallery",
       "title": "Hoki Mai Rā — J Davies & Sandy Kerr",
       "zh": "《Hoki Mai Rā（回到我身边）》J Davies × Sandy Kerr 双人展",
@@ -1910,15 +1921,6 @@ window.EVENTS = {
       "end": "2026-11-03"
     },
     {
-      "venue": "foenander",
-      "title": "Anton Forde | Mārie 10 - There is something immediate about encountering timber and stone. They carry weight, ",
-      "date": "2026-10-10",
-      "kind": "exhibition",
-      "url": "https://foenandergalleries.co.nz/exhibitions/111-anton-forde-marie/",
-      "desc": "Anton Forde | Mārie 10 - 30 Oct 2026 There is something immediate about encountering timber and stone. They carry weight, temperature and texture, as well as residue of where they ",
-      "end": "2026-10-30"
-    },
-    {
       "venue": "lakehouse",
       "title": "community Inner Circle – Ghost Tour Saturday Saturday",
       "date": "2026-10-10",
@@ -1929,21 +1931,21 @@ window.EVENTS = {
     },
     {
       "venue": "aag",
-      "title": "Guided tour | Picasso: Designed by Paul Smith Level 1 Tickets range from $10 to $50",
-      "date": "2026-10-13",
-      "kind": "exhibition",
-      "url": "https://www.aucklandartgallery.com/visit/plan-your-visit/interactive-gallery-map",
-      "desc": "Featured Guided tour | Picasso: Designed by Paul Smith 13 Oct 2026 - 30 Jan 2027 Level 1 Tickets range from $10 to $50 Learn more",
-      "end": "2027-01-30",
-      "img": "https://cdn.aucklandunlimited.com/aag/assets/media/interactive-map-auckland-art-gallery.jpg"
-    },
-    {
-      "venue": "aag",
       "title": "导览 | Picasso: Designed by Paul Smith (Guided tour: Mandarin) Tours 导览票价：$10至$50不等",
       "date": "2026-10-13",
       "kind": "exhibition",
       "url": "https://www.aucklandartgallery.com/visit/events/guided-tour-mandarin-picasso-designed-by-paul-smith",
       "desc": "导览 | Picasso: Designed by Paul Smith (Guided tour: Mandarin) Tours 13 Oct 2026 - 30 Jan 2027 导览票价：$10至$50不等 Learn more Learn more",
+      "end": "2027-01-30",
+      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
+    },
+    {
+      "venue": "aag",
+      "title": "Guided tour | Picasso: Designed by Paul Smith Tours Tickets range from $10 to $50",
+      "date": "2026-10-13",
+      "kind": "exhibition",
+      "url": "https://www.aucklandartgallery.com/visit/events/guided-tour-picasso-designed-by-paul-smith",
+      "desc": "Guided tour | Picasso: Designed by Paul Smith Tours 13 Oct 2026 - 30 Jan 2027 Tickets range from $10 to $50 Learn more Learn more",
       "end": "2027-01-30",
       "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
     },
@@ -2196,14 +2198,6 @@ window.EVENTS = {
       "url": "https://www.timeout.co.nz/upcoming-events/didoontheedge2026",
       "desc": "Oct 24 Book Launch: Dido Edge by Bianca Parker Saturday, October 24, 2026 7:00 PM 8:30 PM Time Out Bookstore Ltd (map) Google Calendar ICS Pre-order Dido on the Edge View Event →",
       "img": "http://static1.squarespace.com/static/6a6833bfaa215337aa7ea56a/6a68342caa215337aa7eb95c/6abebb8bfc3208515dfc1eb0/1790890519663/DOTE_Insta_tile-03+copy.jpg?format=1500w"
-    },
-    {
-      "venue": "motat",
-      "title": "Event Family Currently on Ngā Mirumiru Bubbles Saturday 24 - Monday View more",
-      "date": "2026-10-26",
-      "kind": "opening",
-      "url": "https://www.motat.nz/events/nga-mirumiru-bubbles-2026/",
-      "desc": "Event Family Currently on Ngā Mirumiru Bubbles Saturday 24 - Monday 26 October 2026 View more"
     },
     {
       "venue": "melanieroger",
@@ -2509,6 +2503,16 @@ window.EVENTS = {
     },
     {
       "venue": "aag",
+      "title": "Tour | Te ara toi (The art journey) Multiple Gallery spaces Tickets from $36",
+      "date": "2026-11-16",
+      "kind": "exhibition",
+      "url": "https://www.aucklandartgallery.com/visit/plan-your-visit/interactive-gallery-map",
+      "desc": "Featured Tour | Te ara toi (The art journey) 16 Nov 2026 - 8 Mar 2027 Multiple Gallery spaces Tickets from $36 Learn more",
+      "end": "2027-03-08",
+      "img": "https://cdn.aucklandunlimited.com/aag/assets/media/interactive-map-auckland-art-gallery.jpg"
+    },
+    {
+      "venue": "aag",
       "title": "Tour | Te ara toi (The art journey) Tours Tickets from $36",
       "date": "2026-11-16",
       "kind": "exhibition",
@@ -2525,14 +2529,6 @@ window.EVENTS = {
       "url": "https://www.internationalartcentre.co.nz/auctions/4-nobkr9",
       "desc": "Live Now Important & Rare Art Live Auction • 16 - 30 November 2026",
       "end": "2026-11-30"
-    },
-    {
-      "venue": "poetrylive",
-      "title": "Poetry Live — open mic (every Tuesday)",
-      "zh": "Poetry Live 开放麦（每周二）",
-      "date": "2026-11-17",
-      "kind": "reading",
-      "url": "https://www.thirtynine.co.nz/event-list"
     },
     {
       "venue": "civic",
@@ -2562,13 +2558,6 @@ window.EVENTS = {
       "url": "https://www.aucklandlive.co.nz/show/an-evening-with-mary-beard",
       "desc": "Experience An Evening with Mary Beard at the Kiri Te Kanawa Theatre. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
       "img": "https://cdn.aucklandunlimited.com/live/assets/media/marybeard-webpage-512x363-tf.jpg"
-    },
-    {
-      "venue": "galatos",
-      "title": "Sammy Obeid - Live In NZ -",
-      "date": "2026-11-19",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=1638"
     },
     {
       "venue": "timeout",
@@ -2609,14 +2598,6 @@ window.EVENTS = {
       "img": "https://cdn.aucklandunlimited.com/aag/assets/media/tyrone-te-waa-peka-atu-peka-mai-install-1x1.jpg"
     },
     {
-      "venue": "britomart",
-      "title": "Britomart Saturday Markets",
-      "zh": "Britomart 周六集市",
-      "date": "2026-11-21",
-      "kind": "market",
-      "url": "#"
-    },
-    {
       "venue": "galatos",
       "title": "Honouring Prince &#8230;10 years on",
       "date": "2026-11-21",
@@ -2635,30 +2616,6 @@ window.EVENTS = {
       "desc": "Korean Literati Painting (Mun In Hwa)2026 On View: Saturday 21 November – Wednesday 25 November Main Gallery This is a special Exhibition of Korean Literati Painting (Mun In Hwa) 2",
       "end": "2026-11-25",
       "img": "https://mairangiarts.co.nz/wp-content/uploads/2026/09/001-Three-friends-Lisa-Joo-Cropped-1.jpg"
-    },
-    {
-      "venue": "ostend",
-      "title": "Ostend Market (Waiheke)",
-      "zh": "Ostend 集市（激流岛，周六）",
-      "date": "2026-11-21",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "otaramarket",
-      "title": "Ōtara Flea Market",
-      "zh": "Ōtara 周六集市",
-      "date": "2026-11-21",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "avondale",
-      "title": "Avondale Sunday Markets",
-      "zh": "Avondale 周日集市",
-      "date": "2026-11-22",
-      "kind": "market",
-      "url": "#"
     },
     {
       "venue": "teuru",
@@ -2698,14 +2655,6 @@ window.EVENTS = {
       "url": "https://www.thirtynine.co.nz/event-list"
     },
     {
-      "venue": "pumphouse",
-      "title": "CyanBlue Presents CyanBlue Showcase A vibrant student concert celebrating music, performance and creativity Ge",
-      "date": "2026-11-24",
-      "kind": "gig",
-      "url": "https://pumphouse.co.nz/whats-on/show/cyanblue-showcase-2026/",
-      "desc": "CyanBlue Presents CyanBlue Showcase 2026 A vibrant student concert celebrating music, performance and creativity 24 November 2026 Get tickets Details"
-    },
-    {
       "venue": "depot",
       "title": "DEPOT Te Whare Toi A vibrant arts hub supporting artists and makers Exhibitions & Events Workshops & Classes D",
       "date": "2026-11-25",
@@ -2724,15 +2673,6 @@ window.EVENTS = {
       "desc": "Derek Henderson The Terrible Boredom of Paradise 25th Nov – 20th Jan 2027",
       "end": "2027-01-20",
       "img": "http://melanierogergallery.com/media/cache/bb/3e/bb3e4d80c67500b320981e457d685167.jpg"
-    },
-    {
-      "venue": "michaellett",
-      "title": "Anoushka Akel On the Erratic",
-      "date": "2026-11-25",
-      "kind": "exhibition",
-      "url": "https://lett-thomas.com/exhibition/9315/",
-      "desc": "Anoushka Akel On the Erratic 25 November 2026 — 30 January 2027",
-      "end": "2027-01-30"
     },
     {
       "venue": "pumphouse",
@@ -2976,13 +2916,6 @@ window.EVENTS = {
       "desc": "Event OFFSITE Author talk: Kau Tau by Tainui Stephens 2 Dec 2026 - 5.30PM 5:30 PM - 6:30 PM Ngā Pou Ruahine (L2) Te Matapihi Central Library READ MORE"
     },
     {
-      "venue": "whammy",
-      "title": "Allegra Krieger (USA) + Mali Mali | Strange Universe Summer -",
-      "date": "2026-12-02",
-      "kind": "gig",
-      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
-    },
-    {
       "venue": "aotea",
       "title": "The Sleeping Beauty",
       "date": "2026-12-03",
@@ -3113,14 +3046,6 @@ window.EVENTS = {
       "end": "2026-12-06"
     },
     {
-      "venue": "mothership",
-      "title": "SKAFEST",
-      "date": "2026-12-05",
-      "kind": "gig",
-      "url": "https://www.themothership.co.nz/events/ska-fest-2026/auckland/the-mothership",
-      "desc": "SKAFEST DEC 05 BUY TICKETS"
-    },
-    {
       "venue": "objectspace",
       "title": "Tē väväre: the nothing, the everything",
       "date": "2026-12-05",
@@ -3195,14 +3120,6 @@ window.EVENTS = {
       "venue": "avondale",
       "title": "Avondale Sunday Markets",
       "zh": "Avondale 周日集市",
-      "date": "2026-12-06",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "lacigale",
-      "title": "La Cigale French Market (Sun)",
-      "zh": "La Cigale 法式集市（周日）",
       "date": "2026-12-06",
       "kind": "market",
       "url": "#"
@@ -3382,6 +3299,16 @@ window.EVENTS = {
     },
     {
       "venue": "foenander",
+      "title": "Für Elise Nick Herd Location: Britomart | The Pavilions, Opening: Friday | 5 -7pm Duration: 11 - Open Daily: 1",
+      "date": "2026-12-11",
+      "kind": "exhibition",
+      "url": "https://foenandergalleries.co.nz/exhibitions/115-fur-elise-nick-herd/",
+      "desc": "Für Elise Nick Herd 11 Dec 2026 - 7 Jan 2027 Location: Britomart | The Pavilions, Opening: Friday 11 December | 5 -7pm Duration: 11 - 24 December Open Daily: 10:30am - 4:30pm There",
+      "end": "2027-01-07",
+      "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/115/made-in-silence.jpg"
+    },
+    {
+      "venue": "foenander",
       "title": "Für Elise Nick Herd 11 - Location: Britomart | The Pavilions, Opening: Friday | 5 -7pm Duration: 11 - Open Dai",
       "date": "2026-12-11",
       "kind": "exhibition",
@@ -3435,15 +3362,6 @@ window.EVENTS = {
       "img": "https://pumphouse.co.nz/wp-content/uploads/2026/09/43746194-1-712x521.jpg"
     },
     {
-      "venue": "sparkarena",
-      "title": "BNZ Breakers v Sydney Kings",
-      "date": "2026-12-11",
-      "kind": "opening",
-      "url": "https://www.sparkarena.co.nz/all-events",
-      "desc": "BNZ Breakers v Sydney Kings | 2026-12-11T00:00:00Z | Spark Arena",
-      "img": "https://dynamicmedia.livenationinternational.com/i/k/s/4c2cc0d8-38e3-45cd-87c2-322d9ecb3bcc.png"
-    },
-    {
       "venue": "teoro",
       "title": "Twilight Christmas Market Helensville Showgrounds , Helensville, Auckland Fri 4:00pm – more dates",
       "date": "2026-12-11",
@@ -3475,7 +3393,7 @@ window.EVENTS = {
       "kind": "workshop",
       "url": "https://auctions.webbs.co.nz/auctions/catalog/id/1018",
       "desc": "Current & Upcoming Fine Wines & Whiskies Online Auction | 11—16 December —Accepting Post Auction Offers View Catalogue & Make Offer Jewels, Watches & Luxury Accessories Online Auct",
-      "end": "2027-02-23"
+      "end": "2027-03-01"
     },
     {
       "venue": "basement",
@@ -3583,23 +3501,6 @@ window.EVENTS = {
       "kind": "gig",
       "url": "https://www.hawkinstheatre.co.nz/theatre-events/sound-musicals/",
       "desc": "The Sound of Musicals 12 Dec - 11:00am & 5:00pm 150 mins"
-    },
-    {
-      "venue": "lacigale",
-      "title": "La Cigale French Market (Sat)",
-      "zh": "La Cigale 法式集市（周六）",
-      "date": "2026-12-12",
-      "kind": "market",
-      "url": "#"
-    },
-    {
-      "venue": "lakehouse",
-      "title": "Becroft , exhibition The Great Art Sale ! Exhibition Dates 202",
-      "date": "2026-12-12",
-      "kind": "exhibition",
-      "url": "https://lakehousearts.org.nz/tag/becroft/",
-      "desc": "Becroft , exhibition The Great Art Sale 2026! Exhibition Dates 12 December 2026 - 30 January 202 . Learn More",
-      "end": "2027-01-30"
     },
     {
       "venue": "maritime",
@@ -3736,7 +3637,7 @@ window.EVENTS = {
       "kind": "exhibition",
       "url": "https://www.upstairs.org.nz/events/2026/12/12/emerging-artist-awards-2026",
       "desc": "Current & Upcoming Exhibitions & Events Dec 12 to 17 Jan Emerging Artist Awards 2026 Sat, 12 Dec 2026 6:00 pm Sun, 17 Jan 2027 4:00 pm The Upstairs Art Gallery (map) Google Calenda",
-      "end": "2027-02-13",
+      "end": "2027-03-01",
       "price": "free",
       "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/64b1cd68df7dc7166e295b05/1689374056814/Upstairs+Gallery+logo.jpg?format=1500w"
     },
@@ -3819,15 +3720,6 @@ window.EVENTS = {
       "desc": "On Creation | Edgar Mansfield & Contemporary Sculpture A collaborative exhibition presented by Good Form and Föenander Galleries. 14 - 19 Dec 2026 Opening: 1–3pm on Saturday 28 Nov",
       "end": "2026-12-19",
       "img": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2706/usr/images/exhibitions/main_image_override/114/quiet-gallery-with-golden-cross-artwork.png"
-    },
-    {
-      "venue": "tuningfork",
-      "title": "Lila School of Bands - Term 4 Showcase",
-      "date": "2026-12-14",
-      "kind": "gig",
-      "url": "https://www.tuningfork.co.nz/all-events/lila-school-of-bands-tickets-ae1503565",
-      "desc": "Lila School of Bands - Term 4 Showcase 14 DEC 2026",
-      "img": "https://dynamicmedia.livenationinternational.com/k/v/m/41742ff4-81e8-4cb6-939b-f2ab6aea6f88.jpg"
     },
     {
       "venue": "artis",
@@ -4140,15 +4032,6 @@ window.EVENTS = {
       "img": "https://galatos.co.nz/wp-content/uploads/2026/11/Albatross-nz-tour.jpeg"
     },
     {
-      "venue": "powerstation",
-      "title": "Devin Townsend",
-      "date": "2026-12-21",
-      "kind": "exhibition",
-      "url": "https://www.powerstation.net.nz/shows/devin-townsend-mar-2027",
-      "desc": "Devin Townsend 28 Mar 2027 Show & ticket info",
-      "end": "2027-03-28"
-    },
-    {
       "venue": "poetrylive",
       "title": "Poetry Live — open mic (every Tuesday)",
       "zh": "Poetry Live 开放麦（每周二）",
@@ -4167,11 +4050,11 @@ window.EVENTS = {
     },
     {
       "venue": "motat",
-      "title": "Event Family Summer Holiday Experience | 10am - 4pm View more",
+      "title": "Event Family Currently on Summer Holiday Experience | 10am - 4pm View more",
       "date": "2026-12-23",
       "kind": "exhibition",
       "url": "https://www.motat.nz/events/summer-holiday-experience-2026/",
-      "desc": "Event Family Summer Holiday Experience 23 Dec - 01 Feb | 10am - 4pm View more",
+      "desc": "Event Family Currently on Summer Holiday Experience 23 Dec - 01 Feb | 10am - 4pm View more",
       "end": "2027-02-01"
     },
     {
@@ -4386,6 +4269,13 @@ window.EVENTS = {
       "img": "https://media.pumphouse.nz/wp-content/uploads/2022/11/Mags.jpg"
     },
     {
+      "venue": "whammy",
+      "title": "Marlin's Dreaming -",
+      "date": "2027-01-04",
+      "kind": "gig",
+      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
+    },
+    {
       "venue": "poetrylive",
       "title": "Poetry Live — open mic (every Tuesday)",
       "zh": "Poetry Live 开放麦（每周二）",
@@ -4485,20 +4375,19 @@ window.EVENTS = {
       "url": "#"
     },
     {
-      "venue": "powerstation",
-      "title": "Peaches No Lube So Rude Tour",
-      "date": "2027-01-09",
-      "kind": "opening",
-      "url": "https://www.powerstation.net.nz/shows/peaches-no-lube-so-rude-tour-jan-2027",
-      "desc": "Peaches No Lube So Rude Tour 9 Jan 2027 Show & ticket info"
-    },
-    {
       "venue": "teoro",
       "title": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 6:00pm – more dates",
       "date": "2027-01-09",
       "kind": "opening",
       "url": "https://www.eventfinda.co.nz/2024/men-of-steel-nzs-ultimate-male-revue-show/auckland",
       "desc": "Men of Steel: NZ's Ultimate Male Revue Club Men of Steel , CBD, Auckland Sat 9 Jan 2027 6:00pm – more dates"
+    },
+    {
+      "venue": "whammy",
+      "title": "Pard Rd -",
+      "date": "2027-01-09",
+      "kind": "gig",
+      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
     },
     {
       "venue": "avondale",
@@ -4625,14 +4514,6 @@ window.EVENTS = {
       "img": "https://media.pumphouse.nz/wp-content/uploads/2026/10/SHST306775-Shoreside-Theatre-Shakespeare-Show-Printing-2027-A0-Calendar-Poster-1-712x1007.jpg"
     },
     {
-      "venue": "qtheatre",
-      "title": "Event Tonight's Guest: Rove McManus Rove McManus has had over 25 years of talk show hosting under his belt. Th",
-      "date": "2027-01-15",
-      "kind": "opening",
-      "url": "https://www.qtheatre.co.nz/shows/tonights-guest-rove-mcmanus",
-      "desc": "15 Jan 2027 Event Tonight's Guest: Rove McManus Rove McManus has had over 25 years of talk show hosting under his belt. That's a lot of talking - so why stop now?"
-    },
-    {
       "venue": "tuningfork",
       "title": "The Male Gayz | LATE SHOW",
       "date": "2027-01-15",
@@ -4706,12 +4587,12 @@ window.EVENTS = {
       "url": "#"
     },
     {
-      "venue": "qtheatre",
-      "title": "Theatre Music Broadway Dreams NZ Showcase Broadway Dreams New Zealand proudly presents our Auckland Greatest H",
+      "venue": "teoro",
+      "title": "VILLAGE - East Auckland Siva Afi Workshops Te Oro Music and Arts Centre , Glen Innes, Auckland Sat 11:00am Art",
       "date": "2027-01-16",
-      "kind": "opening",
-      "url": "https://www.qtheatre.co.nz/shows/broadway-dreams-nz-2027-showcase",
-      "desc": "16 Jan 2027 Theatre Music Broadway Dreams NZ 2027 Showcase Broadway Dreams New Zealand proudly presents our 2027 Auckland Greatest Hits Showcase. Featuring Charlie Sutton, Samantha"
+      "kind": "workshop",
+      "url": "https://www.eventfinda.co.nz/2027/village-east-auckland-siva-afi-workshops/auckland/glen-innes",
+      "desc": "VILLAGE - East Auckland Siva Afi Workshops Te Oro Music and Arts Centre , Glen Innes, Auckland Sat 16 Jan 2027 11:00am Arts and Crafts Buy Tickets"
     },
     {
       "venue": "avondale",
@@ -4728,6 +4609,14 @@ window.EVENTS = {
       "date": "2027-01-17",
       "kind": "market",
       "url": "#"
+    },
+    {
+      "venue": "teoro",
+      "title": "The Village Market Helensville Showgrounds , Helensville, Auckland Sun 8:30am – more dates",
+      "date": "2027-01-17",
+      "kind": "market",
+      "url": "https://www.eventfinda.co.nz/2017/kaukapakapa-village-market/auckland/kaukapakapa",
+      "desc": "The Village Market Helensville Showgrounds , Helensville, Auckland Sun 17 Jan 2027 8:30am – more dates"
     },
     {
       "venue": "teuru",
@@ -4813,14 +4702,6 @@ window.EVENTS = {
       "img": "https://ceac.org.nz/media/thumbs/uploads/2026_11/IMG_5548.png.1200x630_q80_crop-smart.png"
     },
     {
-      "venue": "powerstation",
-      "title": "Public Image Ltd (PiL)",
-      "date": "2027-01-20",
-      "kind": "opening",
-      "url": "https://www.powerstation.net.nz/shows/public-image-ltd-pil-jan-2027",
-      "desc": "Public Image Ltd (PiL) 20 Jan 2027 Show & ticket info"
-    },
-    {
       "venue": "tuningfork",
       "title": "The Elovaters",
       "date": "2027-01-21",
@@ -4834,6 +4715,248 @@ window.EVENTS = {
       "date": "2027-01-21",
       "kind": "gig",
       "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
+    },
+    {
+      "venue": "howicklittle",
+      "title": "The season View entire season HLT Presents Tales of the Fellowship Friday at 7.30pm Book Now Show Details HLT ",
+      "date": "2027-01-22",
+      "kind": "exhibition",
+      "url": "https://hlt.nz/whats-on/",
+      "desc": "The 2027 season View entire season HLT Presents Tales of the Fellowship Friday 22 January at 7.30pm Book Now Show Details HLT Presents Screwball Comedy Directed by Matthew Cousins ",
+      "end": "2027-02-20"
+    },
+    {
+      "venue": "howicklittle",
+      "title": "HLT Presents Tales of the Fellowship Friday at 7.30pm Book Now Show Details",
+      "date": "2027-01-22",
+      "kind": "opening",
+      "url": "https://hlt.nz/whats-on/events-calendar/tales-of-the-fellowship/",
+      "desc": "HLT Presents Tales of the Fellowship Friday 22 January at 7.30pm Book Now Show Details"
+    },
+    {
+      "venue": "neckofthewoods",
+      "title": "NECK LEVEL 2",
+      "date": "2027-01-22",
+      "kind": "gig",
+      "url": "https://neckofthewoods.co.nz/events/neck-level-2",
+      "desc": "22 January 2027 – 23 January 2027 NECK LEVEL 2 22 January 2027 – 23 January 2027 22 January 2027 – 23 January 2027",
+      "end": "2027-01-23"
+    },
+    {
+      "venue": "tuningfork",
+      "title": "Close Counters Live",
+      "date": "2027-01-22",
+      "kind": "gig",
+      "url": "https://www.tuningfork.co.nz/all-events/close-counters-tickets-ae1652168",
+      "desc": "Close Counters Live 22 JAN 2027 More Info"
+    },
+    {
+      "venue": "upstairs",
+      "title": "'Forsaken' Max Maclaurin Fri, 4:00 pm Sun, 5:00 pm The Upstairs Art Gallery (map) Google Calendar ICS This bod",
+      "date": "2027-01-22",
+      "kind": "exhibition",
+      "url": "https://www.upstairs.org.nz/events/2027/1/22/forsaken-max-maclaurin",
+      "desc": "Jan 22 to 7 Feb 'Forsaken' Max Maclaurin Fri, 22 Jan 2027 4:00 pm Sun, 7 Feb 2027 5:00 pm The Upstairs Art Gallery (map) Google Calendar ICS This body of work explores a duality in",
+      "end": "2027-02-07",
+      "img": "http://static1.squarespace.com/static/59aa7b5fe3df28884d2a5a66/t/6ac2db4fa540f064c32c7193/1791155033499/Max+Maclaurin+2027+%281%29.jpg?format=1500w"
+    },
+    {
+      "venue": "aag",
+      "title": "Members film screening | Picasso: A Rebel in Paris (January) Film Sold out",
+      "date": "2027-01-23",
+      "kind": "opening",
+      "url": "https://www.aucklandartgallery.com/visit/events/members-film-screening-picasso-a-rebel-in-paris-january",
+      "desc": "Members film screening | Picasso: A Rebel in Paris (January) Film 23 Jan 2027 Sold out Learn more Learn more",
+      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
+    },
+    {
+      "venue": "aag",
+      "title": "Members tour | Picasso: Designed by Paul Smith (January) Tours Sold out",
+      "date": "2027-01-23",
+      "kind": "opening",
+      "url": "https://www.aucklandartgallery.com/visit/events/members-tour-picasso-designed-by-paul-smith-january",
+      "desc": "Members tour | Picasso: Designed by Paul Smith (January) Tours 23 Jan 2027 Sold out Learn more Learn more",
+      "img": "https://www.aucklandartgallery.com/images/logos/aag-logo.svg"
+    },
+    {
+      "venue": "britomart",
+      "title": "Britomart Saturday Markets",
+      "zh": "Britomart 周六集市",
+      "date": "2027-01-23",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "galatos",
+      "title": "The Jazz Room :  A Frank Sinatra and Louis Armstrong Tribute",
+      "date": "2027-01-23",
+      "kind": "opening",
+      "url": "https://galatos.co.nz/live/the-jazz-room-a-frank-sinatra-and-louis-armstrong-tribute/",
+      "desc": "The Jazz Room :  A Frank Sinatra and Louis Armstrong Tribute",
+      "img": "https://galatos.co.nz/wp-content/uploads/2026/09/the-jazz-room-sinatra-and-armstrong.jpg"
+    },
+    {
+      "venue": "lacigale",
+      "title": "La Cigale French Market (Sat)",
+      "zh": "La Cigale 法式集市（周六）",
+      "date": "2027-01-23",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "neckofthewoods",
+      "title": "Estère: Diaspora Baby Tour (AKL)",
+      "date": "2027-01-23",
+      "kind": "gig",
+      "url": "https://neckofthewoods.co.nz/events/estre-diaspora-baby-tour-akl",
+      "desc": "23 January 2027 – 24 January 2027 Estère: Diaspora Baby Tour (AKL) 23 January 2027 – 24 January 2027 23 January 2027 – 24 January 2027",
+      "end": "2027-01-24"
+    },
+    {
+      "venue": "ostend",
+      "title": "Ostend Market (Waiheke)",
+      "zh": "Ostend 集市（激流岛，周六）",
+      "date": "2027-01-23",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "otaramarket",
+      "title": "Ōtara Flea Market",
+      "zh": "Ōtara 周六集市",
+      "date": "2027-01-23",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "pumphouse",
+      "title": "The PumpHouse Theatre Presents Improv For Beginners Get a taste for improv with guest tutor Jeff Sleeman Get t",
+      "date": "2027-01-23",
+      "kind": "opening",
+      "url": "https://pumphouse.co.nz/whats-on/show/beginners-improv/",
+      "desc": "The PumpHouse Theatre Presents Improv For Beginners Get a taste for improv with guest tutor Jeff Sleeman 23 January 2027 Get tickets Details",
+      "img": "https://media.pumphouse.nz/wp-content/uploads/2025/01/Jeff-informal-scaled-e1736128648509-712x488.jpg"
+    },
+    {
+      "venue": "tuningfork",
+      "title": "Honestav: Sweet American Boy Tour",
+      "date": "2027-01-23",
+      "kind": "opening",
+      "url": "https://www.tuningfork.co.nz/all-events/honestav-tickets-ae1621269",
+      "desc": "Honestav: Sweet American Boy Tour 23 JAN 2027"
+    },
+    {
+      "venue": "whammy",
+      "title": "Cancer Bats (CAN) -",
+      "date": "2027-01-23",
+      "kind": "gig",
+      "url": "https://www.undertheradar.co.nz/feeds/showsIcalVenues.php?vid=316"
+    },
+    {
+      "venue": "avondale",
+      "title": "Avondale Sunday Markets",
+      "zh": "Avondale 周日集市",
+      "date": "2027-01-24",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "lacigale",
+      "title": "La Cigale French Market (Sun)",
+      "zh": "La Cigale 法式集市（周日）",
+      "date": "2027-01-24",
+      "kind": "market",
+      "url": "#"
+    },
+    {
+      "venue": "sparkarena",
+      "title": "BNZ Breakers v Cairns Taipans",
+      "date": "2027-01-24",
+      "kind": "opening",
+      "url": "https://www.sparkarena.co.nz/all-events",
+      "desc": "BNZ Breakers v Cairns Taipans | 2027-01-24T00:00:00Z | Spark Arena",
+      "img": "https://dynamicmedia.livenationinternational.com/i/k/s/4c2cc0d8-38e3-45cd-87c2-322d9ecb3bcc.png"
+    },
+    {
+      "venue": "asbwaterfront",
+      "title": "Misery",
+      "date": "2027-01-26",
+      "kind": "exhibition",
+      "url": "https://www.atc.co.nz/whats-on/2027-season/misery",
+      "desc": "Auckland Theatre Company presents Misery by William Goldman | Based on the Novel by Stephen King 26 Jan – 20 Feb 2027 ASB Waterfront Theatre Book Tickets Subscribe Now",
+      "end": "2027-02-20"
+    },
+    {
+      "venue": "objectspace",
+      "title": "Reformed",
+      "date": "2027-01-26",
+      "kind": "exhibition",
+      "url": "https://www.objectspace.org.nz/exhibitions/reformed/",
+      "desc": "Tāmaki Makaurau Auckland Reformed 26 Jan–7 Mar 2027",
+      "end": "2027-03-07",
+      "img": "https://www.objectspace.org.nz/assets/sm/upload/72/bf/pd/g3/image2.png?k=aacd944a43"
+    },
+    {
+      "venue": "poetrylive",
+      "title": "Poetry Live — open mic (every Tuesday)",
+      "zh": "Poetry Live 开放麦（每周二）",
+      "date": "2027-01-26",
+      "kind": "reading",
+      "url": "https://www.thirtynine.co.nz/event-list"
+    },
+    {
+      "venue": "townhall",
+      "title": "Joe Jackson",
+      "date": "2027-01-26",
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/show/joe-jackson",
+      "desc": "Experience Joe Jackson live in the Auckland Town Hall. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/joe-jackson-512x363-auckland-live.jpg"
+    },
+    {
+      "venue": "melanieroger",
+      "title": "Caitlin Devoy / Priscilla Rose Howe / Anna Sisson Feast",
+      "date": "2027-01-27",
+      "kind": "exhibition",
+      "url": "https://melanierogergallery.com/exhibitions/feast",
+      "desc": "Caitlin Devoy / Priscilla Rose Howe / Anna Sisson Feast 27th Jan – 20th Feb 2027",
+      "end": "2027-02-20",
+      "img": "http://melanierogergallery.com/media/cache/38/35/38357e6dec98ed886613d29b335e1637.jpg"
+    },
+    {
+      "venue": "sparkarena",
+      "title": "Bryson Tiller 'The Neo Trapsoul Tour'",
+      "date": "2027-01-27",
+      "kind": "opening",
+      "url": "https://www.sparkarena.co.nz/all-events",
+      "desc": "Bryson Tiller 'The Neo Trapsoul Tour' | 2027-01-27T00:00:00Z | Spark Arena",
+      "img": "https://dynamicmedia.livenationinternational.com/t/u/n/522748fd-b422-4a0b-bcad-c7ef8f3988f0.jpg"
+    },
+    {
+      "venue": "townhall",
+      "title": "Sienna Spiro",
+      "date": "2027-01-27",
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/show/sienna-spiro",
+      "desc": "Experience Sienna Spiro at the Auckland Town Hall. Visit aucklandlive.co.nz to find out about the best shows and events in Auckland.",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/siennaspiro-aucklandtownhall-512x363.jpg"
+    },
+    {
+      "venue": "townhall",
+      "title": "An Evening with David Sedaris",
+      "date": "2027-01-28",
+      "kind": "gig",
+      "url": "https://www.aucklandlive.co.nz/show/david-sedaris",
+      "desc": "Experience An Evening with David Sedaris live in the Auckland Town Hall. Visit aucklandlive.co.nz to find out about the best shows coming to Auckland.",
+      "img": "https://cdn.aucklandunlimited.com/live/assets/media/david-sedaris27-512x363-auckland-live.jpg"
+    },
+    {
+      "venue": "tuningfork",
+      "title": "Casey Rocket",
+      "date": "2027-01-28",
+      "kind": "opening",
+      "url": "https://www.tuningfork.co.nz/all-events/casey-rocket-tickets-ae1570087",
+      "desc": "Casey Rocket 28 JAN 2027"
     }
   ]
 };
